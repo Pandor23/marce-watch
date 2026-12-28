@@ -1,0 +1,61 @@
+{
+  "method": "Exact PNG byte comparison: same browser and viewport, local vs public",
+  "results": [
+    {
+      "file": "android.png",
+      "identical": false
+    },
+    {
+      "file": "chat-hidden.png",
+      "identical": false
+    },
+    {
+      "file": "desktop-1920.png",
+      "identical": false
+    },
+    {
+      "file": "desktop-2560.png",
+      "identical": false
+    },
+    {
+      "file": "error.png",
+      "identical": false
+    },
+    {
+      "file": "fullscreen.png",
+      "identical": true
+    },
+    {
+      "file": "iphone.png",
+      "identical": false
+    },
+    {
+      "file": "laptop.png",
+      "identical": false
+    },
+    {
+      "file": "loading.png",
+      "identical": false
+    },
+    {
+      "file": "mobile-320.png",
+      "identical": false
+    },
+    {
+      "file": "offline.png",
+      "identical": false
+    },
+    {
+      "file": "reference-1672.png",
+      "identical": false
+    },
+    {
+      "file": "tablet.png",
+      "identical": false
+    },
+    {
+      "file": "wide-short.png",
+      "identical": false
+    }
+  ]
+}

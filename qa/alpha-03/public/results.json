@@ -1,0 +1,402 @@
+{
+  "utc": "2026-12-28T23:32:50.200Z",
+  "browser": "Installed Microsoft Edge / Chromium",
+  "results": [
+    {
+      "name": "Layout reference-1672",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 941,
+        "scrollWidth": 1672,
+        "viewportHeight": 941,
+        "ratio": 1.9229914659395042,
+        "playerWidthShare": 0.7329964871757856,
+        "top": 143.890625,
+        "player": {
+          "x": 20.0625,
+          "y": 143.890625,
+          "width": 1190.03125,
+          "height": 618.84375,
+          "top": 143.890625,
+          "right": 1210.09375,
+          "bottom": 762.734375,
+          "left": 20.0625
+        },
+        "chat": {
+          "x": 1226.8125,
+          "y": 143.890625,
+          "width": 433.484375,
+          "height": 618.84375,
+          "top": 143.890625,
+          "right": 1660.296875,
+          "bottom": 762.734375,
+          "left": 1226.8125
+        }
+      }
+    },
+    {
+      "name": "Layout desktop-1920",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 1080,
+        "scrollWidth": 1920,
+        "viewportHeight": 1080,
+        "ratio": 1.9230211081794195,
+        "playerWidthShare": 0.7329969744462231,
+        "top": 165.234375,
+        "player": {
+          "x": 23.03125,
+          "y": 165.234375,
+          "width": 1366.546875,
+          "height": 710.625,
+          "top": 165.234375,
+          "right": 1389.578125,
+          "bottom": 875.859375,
+          "left": 23.03125
+        },
+        "chat": {
+          "x": 1408.765625,
+          "y": 165.234375,
+          "width": 497.78125,
+          "height": 710.625,
+          "top": 165.234375,
+          "right": 1906.546875,
+          "bottom": 875.859375,
+          "left": 1408.765625
+        }
+      }
+    },
+    {
+      "name": "Accessibility desktop-1920",
+      "status": "PASS",
+      "detail": {
+        "violations": 0
+      }
+    },
+    {
+      "name": "Layout desktop-2560",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 1440,
+        "scrollWidth": 2560,
+        "viewportHeight": 1440,
+        "ratio": 1.9229893966128526,
+        "playerWidthShare": 0.7329985102678375,
+        "top": 220.3125,
+        "player": {
+          "x": 30.71875,
+          "y": 220.3125,
+          "width": 1822.0625,
+          "height": 947.515625,
+          "top": 220.3125,
+          "right": 1852.78125,
+          "bottom": 1167.828125,
+          "left": 30.71875
+        },
+        "chat": {
+          "x": 1878.375,
+          "y": 220.3125,
+          "width": 663.703125,
+          "height": 947.515625,
+          "top": 220.3125,
+          "right": 2542.078125,
+          "bottom": 1167.828125,
+          "left": 1878.375
+        }
+      }
+    },
+    {
+      "name": "Layout laptop",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 768,
+        "scrollWidth": 1366,
+        "viewportHeight": 768,
+        "ratio": 1.9230103271288108,
+        "playerWidthShare": 0.7329962639512546,
+        "top": 117.5,
+        "player": {
+          "x": 16.703125,
+          "y": 117.5,
+          "width": 971.78125,
+          "height": 505.34375,
+          "top": 117.5,
+          "right": 988.484375,
+          "bottom": 622.84375,
+          "left": 16.703125
+        },
+        "chat": {
+          "x": 1002.125,
+          "y": 117.5,
+          "width": 353.984375,
+          "height": 505.34375,
+          "top": 117.5,
+          "right": 1356.109375,
+          "bottom": 622.84375,
+          "left": 1002.125
+        }
+      }
+    },
+    {
+      "name": "Layout wide-short",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 800,
+        "scrollWidth": 1920,
+        "viewportHeight": 800,
+        "ratio": 1.9230015732138086,
+        "playerWidthShare": 0.7329916386635439,
+        "top": 122.390625,
+        "player": {
+          "x": 265.953125,
+          "y": 122.390625,
+          "width": 1012.25,
+          "height": 526.390625,
+          "top": 122.390625,
+          "right": 1278.203125,
+          "bottom": 648.78125,
+          "left": 265.953125
+        },
+        "chat": {
+          "x": 1292.421875,
+          "y": 122.390625,
+          "width": 368.734375,
+          "height": 526.390625,
+          "top": 122.390625,
+          "right": 1661.15625,
+          "bottom": 648.78125,
+          "left": 1292.421875
+        }
+      }
+    },
+    {
+      "name": "Layout tablet",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 1051,
+        "scrollWidth": 768,
+        "viewportHeight": 1024,
+        "ratio": 1.7777900674704126,
+        "playerWidthShare": 0.5,
+        "top": 96,
+        "player": {
+          "x": 9.203125,
+          "y": 96,
+          "width": 753.421875,
+          "height": 423.796875,
+          "top": 96,
+          "right": 762.625,
+          "bottom": 519.796875,
+          "left": 9.203125
+        },
+        "chat": {
+          "x": 9.203125,
+          "y": 615.796875,
+          "width": 753.421875,
+          "height": 400,
+          "top": 615.796875,
+          "right": 762.625,
+          "bottom": 1015.796875,
+          "left": 9.203125
+        }
+      }
+    },
+    {
+      "name": "Layout iphone",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 844,
+        "scrollWidth": 390,
+        "viewportHeight": 844,
+        "ratio": 1.7777777777777777,
+        "playerWidthShare": 0.5,
+        "top": 83,
+        "player": {
+          "x": 8,
+          "y": 83,
+          "width": 374,
+          "height": 210.375,
+          "top": 83,
+          "right": 382,
+          "bottom": 293.375,
+          "left": 8
+        },
+        "chat": {
+          "x": 8,
+          "y": 383.375,
+          "width": 374,
+          "height": 360,
+          "top": 383.375,
+          "right": 382,
+          "bottom": 743.375,
+          "left": 8
+        }
+      }
+    },
+    {
+      "name": "Accessibility iphone",
+      "status": "PASS",
+      "detail": {
+        "violations": 0
+      }
+    },
+    {
+      "name": "Layout android",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 800,
+        "scrollWidth": 360,
+        "viewportHeight": 800,
+        "ratio": 1.7777777777777777,
+        "playerWidthShare": 0.5,
+        "top": 83,
+        "player": {
+          "x": 8,
+          "y": 83,
+          "width": 344,
+          "height": 193.5,
+          "top": 83,
+          "right": 352,
+          "bottom": 276.5,
+          "left": 8
+        },
+        "chat": {
+          "x": 8,
+          "y": 366.5,
+          "width": 344,
+          "height": 360,
+          "top": 366.5,
+          "right": 352,
+          "bottom": 726.5,
+          "left": 8
+        }
+      }
+    },
+    {
+      "name": "Layout mobile-320",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 739,
+        "scrollWidth": 320,
+        "viewportHeight": 568,
+        "ratio": 1.7777777777777777,
+        "playerWidthShare": 0.5,
+        "top": 83,
+        "player": {
+          "x": 8,
+          "y": 83,
+          "width": 304,
+          "height": 171,
+          "top": 83,
+          "right": 312,
+          "bottom": 254,
+          "left": 8
+        },
+        "chat": {
+          "x": 8,
+          "y": 344,
+          "width": 304,
+          "height": 360,
+          "top": 344,
+          "right": 312,
+          "bottom": 704,
+          "left": 8
+        }
+      }
+    },
+    {
+      "name": "Minimal viewer interface",
+      "status": "PASS",
+      "detail": {
+        "viewerText": "Saltar al reproductor\nMARCE WATCH\nVideo de prueba\nPosición del video\nVolumen\n0:00 / 0:07\n\nCHAT DE KICK\n\nDemostración · sin conexión a Kick\n\nLuna: ¡Hola, Chiquillxs!\n\nNico: Video de prueba listo.\n\nSofi: Se ve muy bien ✨\n\nAki: Ya estoy por acá.\n\nMateo: ¡Buenas noches!\n\nYaka: Todo listo para empezar.\n\nAoi: Qué linda la sala 💜\n\nRen: Un saludo para todos.\n\nLuna: Acá nos quedamos 🌸\n\nMensaje de prueba local\nSUSCRIBIRSE EN KICK\nAPOYAR EN PATREON"
+      }
+    },
+    {
+      "name": "Play / pause directly",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Mute / volume / seek",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Fullscreen enter / exit",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Hide chat / expand / restore",
+      "status": "PASS",
+      "detail": {
+        "before": 1361,
+        "after": 1878
+      }
+    },
+    {
+      "name": "Chat demo / unconfirmed links",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Keyboard / reduced motion",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "State offline",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "State loading",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "State error",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Real media error / retry",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Constrained CPU playback",
+      "status": "PASS",
+      "detail": {
+        "frames": 7,
+        "dropped": 1
+      }
+    },
+    {
+      "name": "Console / resources / network",
+      "status": "PASS",
+      "detail": {
+        "errors": 0,
+        "badResources": 0,
+        "external": 0
+      }
+    }
+  ],
+  "a11y": [
+    {
+      "state": "desktop-1920",
+      "violations": []
+    },
+    {
+      "state": "iphone",
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "badResources": [],
+  "external": [],
+  "performance": {
+    "domNodes": 146,
+    "resourceBytes": 0
+  }
+}
