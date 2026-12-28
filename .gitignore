@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.local/
+*.log
+*.zip
+.env
+.env.*
+!.env.example
+GIT_CHECKPOINT.txt
+*.sha256
