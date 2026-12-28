@@ -8,8 +8,7 @@ export type CommunityLink = {
 export const siteConfig = {
   name: "MARCE WATCH",
   slogan: "Un lugar para los Chiquillxs.",
-  version: "Alpha 0.2",
-  party: { title: "Una noche bajo los cerezos" },
+  version: "Alpha 0.2.1",
   media: {
     kind: "file" as const,
     src: import.meta.env.BASE_URL + "media/sakura-demo.webm",
@@ -18,8 +17,8 @@ export const siteConfig = {
   },
   // Solo URLs públicas confirmadas. Sin claves de emisión, credenciales o tokens.
   links: [
-    { id: "kick", name: "Suscribirme en Kick", url: null, icon: "kick" },
-    { id: "patreon", name: "Patreon", url: null, icon: "patreon" },
+    { id: "kick", name: "SUSCRIBIRSE EN KICK", url: null, icon: "kick" },
+    { id: "patreon", name: "APOYAR EN PATREON", url: null, icon: "patreon" },
   ] satisfies CommunityLink[],
   // Embed público opcional. null conserva la demo hasta confirmar canal/proveedor.
   chat: { channel: null as string | null },

@@ -1,24 +1,19 @@
 import { useEffect, useRef, useState } from "react";
 import type { DemoState } from "../config/site";
 import { siteConfig } from "../config/site";
-import { Icon, Logo } from "./Brand";
+import { Icon } from "./Brand";
 export function Player({
   state,
   chatVisible,
   onChatToggle,
-  cinema,
-  onCinemaToggle,
 }: {
   state: DemoState;
   chatVisible: boolean;
   onChatToggle: () => void;
-  cinema: boolean;
-  onCinemaToggle: () => void;
 }) {
   const video = useRef<HTMLVideoElement>(null),
     frame = useRef<HTMLDivElement>(null);
   const [playing, setPlaying] = useState(false),
-    [started, setStarted] = useState(false),
     [loading, setLoading] = useState(false),
     [error, setError] = useState(""),
     [muted, setMuted] = useState(false),
@@ -32,7 +27,6 @@ export function Player({
     failed = state === "error" || !!error;
   useEffect(() => {
     setPlaying(false);
-    setStarted(false);
     setTime(0);
     setError("");
     setLoading(false);
@@ -55,10 +49,9 @@ export function Player({
       if (v.paused) {
         setLoading(true);
         await v.play();
-        setStarted(true);
       } else v.pause();
     } catch {
-      setError("El video no pudo comenzar. Probá de nuevo.");
+      setError("No se pudo reproducir el video.");
     } finally {
       setLoading(false);
     }
@@ -72,41 +65,29 @@ export function Player({
         const v = video.current as
           (HTMLVideoElement & { webkitEnterFullscreen?: () => void }) | null;
         if (v?.webkitEnterFullscreen) v.webkitEnterFullscreen();
-        else
-          setNotice(
-            "Pantalla completa no disponible en este navegador. Podés usar el modo cine.",
-          );
+        else setNotice("Pantalla completa no disponible en este navegador.");
       }
     } catch {
-      setNotice("No se pudo abrir pantalla completa. Podés usar el modo cine.");
+      setNotice("No se pudo abrir pantalla completa.");
     }
   }
   function retry() {
     setError("");
     setLoading(false);
-    setStarted(false);
     video.current?.load();
   }
   const clock = (n: number) =>
-    `${Math.floor(n / 60)}:${String(Math.floor(n % 60)).padStart(2, "0")}`;
+    Number.isFinite(n)
+      ? `${Math.floor(n / 60)}:${String(Math.floor(n % 60)).padStart(2, "0")}`
+      : "0:00";
   return (
-    <section className="player-card" aria-label="Reproductor de demostración">
-      <div
-        ref={frame}
-        className={"player-frame " + (started && !offline ? "has-started" : "")}
-      >
-        <img
-          className="player-art"
-          src={siteConfig.media.poster}
-          alt="Ilustración original: cerezos en flor y un torii junto al lago bajo una luna violeta"
-          width="1600"
-          height="900"
-          fetchPriority="high"
-        />
+    <section className="player-card" aria-label="Reproductor de video">
+      <div ref={frame} className="player-frame">
         {!offline && (
           <video
             ref={video}
             src={siteConfig.media.src}
+            poster={siteConfig.media.poster}
             preload="metadata"
             playsInline
             loop
@@ -114,7 +95,6 @@ export function Player({
             aria-label={siteConfig.media.label}
             onPlay={() => {
               setPlaying(true);
-              setStarted(true);
               setLoading(false);
             }}
             onPause={() => setPlaying(false)}
@@ -124,75 +104,29 @@ export function Player({
             onCanPlay={() => setLoading(false)}
             onError={() => {
               setLoading(false);
-              setError("No pudimos cargar el clip de prueba.");
+              setError("No se pudo cargar el video.");
             }}
           />
         )}
-        <div className="screen-top">
-          <span className={"screen-label " + (offline ? "offline" : "")}>
-            <span className="status-dot" />
-            {offline ? "FUERA DE DIRECTO" : "VISTA PREVIA · DEMO"}
-          </span>
-          <span className="screen-watermark">MW / SAKURA NIGHTS</span>
-        </div>
+        {!offline && <span className="demo-label">Video de prueba</span>}
         {offline ? (
-          <div className="screen-center offline-center">
-            <Logo large />
-            <span className="screen-kicker">LA SALA DESCANSA UN RATITO</span>
-            <h2>
-              Nos vemos pronto,
-              <br />
-              <em>Chiquillxs.</em>
-            </h2>
-            <p>Guardamos tu lugar bajo los cerezos.</p>
+          <div className="player-message offline-message">
+            <Icon name="moon" size={28} />
+            <h1>Fuera de directo</h1>
           </div>
         ) : failed ? (
-          <div className="screen-center screen-message" role="alert">
-            <Icon name="moon" size={34} />
-            <h2>Una pequeña pausa</h2>
-            <p>
-              {state === "error"
-                ? "Error simulado para revisar la interfaz."
-                : error}
-            </p>
-            {state === "error" ? (
-              <span className="demo-note">
-                Seleccioná «Online · demo» para volver.
-              </span>
-            ) : (
-              <button className="primary" onClick={retry}>
+          <div className="player-message" role="alert">
+            <p>{state === "error" ? "Error de prueba." : error}</p>
+            {state !== "error" && (
+              <button className="retry-button" onClick={retry}>
                 Volver a cargar
               </button>
             )}
           </div>
         ) : busy ? (
-          <div className="screen-center screen-message" role="status">
+          <div className="player-message" role="status">
             <span className="loader" />
-            <h2>Preparando la sala</h2>
-            <p>
-              {state === "loading"
-                ? "Estado de carga simulado."
-                : "Cargando el clip de prueba…"}
-            </p>
-          </div>
-        ) : !started ? (
-          <div className="screen-center welcome-center">
-            <span className="screen-kicker">
-              ESTE ES NUESTRO PEQUEÑO UNIVERSO
-            </span>
-            <h2>
-              Buenas historias.
-              <br />
-              <em>Mejor compañía.</em>
-            </h2>
-            <button className="hero-play" onClick={togglePlay}>
-              <span className="play-disc">
-                <Icon name="play" size={23} />
-              </span>
-              <span>
-                Entrar a la sala<small>Reproducir demo original</small>
-              </span>
-            </button>
+            <p>Cargando video…</p>
           </div>
         ) : null}
         {!offline && (
@@ -248,10 +182,9 @@ export function Player({
                 />
               </label>
               <span className="timecode">
-                {clock(time)} <span>/ {clock(duration)}</span>
+                {clock(time)} / {clock(duration)}
               </span>
               <span className="control-spacer" />
-              <span className="quality-badge">DEMO · SIN AUDIO</span>
               <button
                 className="icon-button"
                 aria-label={chatVisible ? "Ocultar chat" : "Mostrar chat"}
@@ -259,16 +192,6 @@ export function Player({
                 onClick={onChatToggle}
               >
                 <Icon name="chat" />
-              </button>
-              <button
-                className="icon-button"
-                aria-label={
-                  cinema ? "Salir del modo cine" : "Activar modo cine"
-                }
-                aria-pressed={cinema}
-                onClick={onCinemaToggle}
-              >
-                <Icon name="cinema" />
               </button>
               <button
                 className="icon-button"
@@ -284,15 +207,6 @@ export function Player({
             </div>
           </div>
         )}
-      </div>
-      <div className="player-caption">
-        <span>
-          <span className="tiny-flower">✧</span>{" "}
-          {offline
-            ? "Hasta nuestro próximo encuentro"
-            : "Sakura nocturna — material original de prueba"}
-        </span>
-        <span>{offline ? "Estado simulado" : "Sin transmisión real"}</span>
       </div>
       <p className="sr-only" role="status">
         {notice}

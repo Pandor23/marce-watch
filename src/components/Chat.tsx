@@ -1,42 +1,20 @@
 import { useState } from "react";
 import type { FormEvent } from "react";
-import { Icon, Sakura } from "./Brand";
+import { Icon } from "./Brand";
 import { siteConfig } from "../config/site";
 import { getKickChatUrl } from "../config/chat";
 const seed = [
-  {
-    name: "Luna",
-    color: "pink",
-    text: "Llegué con un té y toda la buena vibra 🌸",
-    time: "20:31",
-  },
-  {
-    name: "Nico",
-    color: "purple",
-    text: "Este lugar se siente como un abrazo.",
-    time: "20:31",
-  },
-  {
-    name: "Sofi",
-    color: "blue",
-    text: "El equipo de las mantitas ya está listo ✨",
-    time: "20:32",
-  },
-  {
-    name: "Marce · demo",
-    color: "pink",
-    text: "Acomódense, Chiquillxs. Este es su lugar 💜",
-    time: "20:32",
-    host: true,
-  },
-  {
-    name: "Aki",
-    color: "purple",
-    text: "Qué lindo encontrarnos acá otra vez.",
-    time: "20:33",
-  },
+  { name: "Luna", text: "¡Hola, Chiquillxs!", color: "#d991ff" },
+  { name: "Nico", text: "Video de prueba listo.", color: "#bf91f9" },
+  { name: "Sofi", text: "Se ve muy bien ✨", color: "#ed84d0" },
+  { name: "Aki", text: "Ya estoy por acá.", color: "#da88f8" },
+  { name: "Mateo", text: "¡Buenas noches!", color: "#a5a2ff" },
+  { name: "Yaka", text: "Todo listo para empezar.", color: "#76d9b0" },
+  { name: "Aoi", text: "Qué linda la sala 💜", color: "#da88f8" },
+  { name: "Ren", text: "Un saludo para todos.", color: "#ffb57d" },
+  { name: "Luna", text: "Acá nos quedamos 🌸", color: "#d991ff" },
 ];
-function DemoChat({ onHide }: { onHide: () => void }) {
+function DemoChat() {
   const [messages, setMessages] = useState(seed),
     [draft, setDraft] = useState("");
   function send(e: FormEvent) {
@@ -44,39 +22,13 @@ function DemoChat({ onHide }: { onHide: () => void }) {
     const text = draft.trim();
     if (!text) return;
     setMessages((m) =>
-      [
-        ...m,
-        {
-          name: "Vos · local",
-          color: "blue",
-          text,
-          time: new Date().toLocaleTimeString("es", {
-            hour: "2-digit",
-            minute: "2-digit",
-          }),
-        },
-      ].slice(-30),
+      [...m, { name: "Vos · local", color: "#c3a6ff", text }].slice(-30),
     );
     setDraft("");
   }
   return (
-    <aside className="chat-card" aria-labelledby="chat-title">
-      <div className="chat-heading">
-        <h2 id="chat-title">
-          <Icon name="chat" size={18} /> La charla
-        </h2>
-        <button
-          className="icon-button"
-          aria-label="Ocultar chat lateral"
-          onClick={onHide}
-        >
-          <Icon name="close" size={17} />
-        </button>
-      </div>
-      <div className="chat-demo">
-        <span>CHAT DE DEMOSTRACIÓN</span>
-        <small>Sin conexión con Kick</small>
-      </div>
+    <>
+      <p className="chat-demo">Demostración · sin conexión a Kick</p>
       <div
         className="chat-messages"
         role="log"
@@ -86,91 +38,68 @@ function DemoChat({ onHide }: { onHide: () => void }) {
         aria-relevant="additions"
       >
         {messages.map((m, i) => (
-          <div
-            className={
-              "chat-message " + ("host" in m && m.host ? "host-message" : "")
-            }
-            key={i}
-          >
-            <div className={"avatar " + m.color}>{m.name.charAt(0)}</div>
-            <div>
-              <div className="message-meta">
-                <b className={m.color}>{m.name}</b>
-                {"host" in m && m.host && <Sakura className="host-flower" />}
-                <time>{m.time}</time>
-              </div>
-              <p>{m.text}</p>
-            </div>
-          </div>
-        ))}
-        <div className="chat-welcome">
-          <Sakura />
-          <p>
-            Un rincón para compartir.
-            <br />
-            <span>Una comunidad para quedarse.</span>
+          <p className="chat-message" key={i}>
+            <Icon name="kick" size={18} />
+            <span>
+              <b style={{ color: m.color }}>{m.name}:</b> {m.text}
+            </span>
           </p>
-        </div>
+        ))}
       </div>
       <form onSubmit={send} className="chat-form">
         <label className="sr-only" htmlFor="chat-draft">
           Mensaje de prueba local
         </label>
-        <div className="chat-input-wrap">
-          <input
-            id="chat-draft"
-            placeholder="Dejá un mensajito…"
-            value={draft}
-            maxLength={300}
-            autoComplete="off"
-            onChange={(e) => setDraft(e.target.value)}
-          />
-          <button
-            className="icon-button send-button"
-            type="submit"
-            aria-label="Enviar mensaje local"
-            disabled={!draft.trim()}
-          >
-            <Icon name="send" size={19} />
-          </button>
-        </div>
-        <p>
-          <span className="chat-input-icon">✧</span> Solo en este navegador. No
-          se envía a Kick.
-        </p>
+        <input
+          id="chat-draft"
+          placeholder="Mensaje de prueba"
+          value={draft}
+          maxLength={300}
+          autoComplete="off"
+          onChange={(e) => setDraft(e.target.value)}
+        />
+        <button
+          className="icon-button"
+          type="submit"
+          aria-label="Enviar mensaje local"
+          disabled={!draft.trim()}
+        >
+          <Icon name="send" size={18} />
+        </button>
       </form>
-    </aside>
+    </>
   );
 }
-
 export function Chat({ onHide }: { onHide: () => void }) {
   const url = getKickChatUrl(siteConfig.chat.channel);
-  if (!url) return <DemoChat onHide={onHide} />;
   return (
-    <aside
-      className="chat-card external-chat"
-      aria-label="Chat público externo"
-    >
+    <aside className="chat-card" aria-labelledby="chat-title">
       <div className="chat-heading">
-        <h2>La charla · Kick</h2>
+        <h2 id="chat-title">
+          <Icon name="kick" size={42} />
+          <span>
+            CHAT DE <em>KICK</em>
+          </span>
+        </h2>
         <button
           className="icon-button"
           aria-label="Ocultar chat lateral"
           onClick={onHide}
         >
-          <Icon name="close" />
+          <Icon name="close" size={18} />
         </button>
       </div>
-      <p className="external-chat-note">
-        Embed público de Kick.CX · proveedor independiente
-      </p>
-      <iframe
-        src={url}
-        title="Chat público de Kick mediante Kick.CX"
-        sandbox="allow-scripts allow-same-origin"
-        referrerPolicy="no-referrer"
-        loading="lazy"
-      />
+      {url ? (
+        <iframe
+          src={url}
+          title="Chat público de Kick mediante Kick.CX"
+          sandbox="allow-scripts allow-same-origin"
+          referrerPolicy="no-referrer"
+          loading="lazy"
+        />
+      ) : (
+        <DemoChat />
+      )}
     </aside>
   );
 }

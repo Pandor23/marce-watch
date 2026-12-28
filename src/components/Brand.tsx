@@ -1,45 +1,42 @@
-import type { CSSProperties } from "react";
-export function Sakura({
-  className = "",
-  style,
-}: {
-  className?: string;
-  style?: CSSProperties;
-}) {
+export function Sakura({ className = "" }: { className?: string }) {
   return (
     <svg
       className={className}
-      style={style}
-      viewBox="0 0 48 48"
-      fill="currentColor"
+      viewBox="0 0 100 100"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="3"
+      strokeLinecap="round"
       aria-hidden="true"
     >
-      <g>
-        {[0, 72, 144, 216, 288].map((r) => (
-          <path
-            key={r}
-            transform={`rotate(${r} 24 24)`}
-            d="M24 24C11 19 11 9 18 6L24 10L30 6C37 9 37 19 24 24Z"
-          />
-        ))}
-      </g>
-      <circle cx="24" cy="24" r="3" fill="#100C18" />
+      {[0, 72, 144, 216, 288].map((r) => (
+        <g key={r} transform={`rotate(${r} 50 50)`}>
+          <path d="M50 50C24 34 26 12 42 9Q48 8 50 20Q52 8 58 9C74 12 76 34 50 50Z" />
+          <path d="M50 50V35" strokeWidth="1.2" />
+        </g>
+      ))}
     </svg>
   );
 }
-export function Logo({ large = false }: { large?: boolean }) {
+export function Logo() {
   return (
-    <span className={"logo " + (large ? "logo-large" : "")}>
+    <span className="logo">
       <Sakura className="logo-flower" />
-      <span className="wordmark">
-        MARCE<span>WATCH</span>
-        <small>UN LUGAR PARA LOS CHIQUILLXS</small>
-      </span>
+      <span className="wordmark">MARCE WATCH</span>
     </span>
   );
 }
 export function Icon({ name, size = 20 }: { name: string; size?: number }) {
+  if (name === "patreon")
+    return (
+      <svg width={size} height={size} viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="23" fill="#fa6295" />
+        <rect x="10" y="10" width="5" height="28" rx="1" fill="#fff3fa" />
+        <circle cx="28" cy="22" r="10" fill="#fff3fa" />
+      </svg>
+    );
   const paths: Record<string, string> = {
+    external: "M14 3h7v7M21 3l-10 10M10 5H4v16h16v-6",
     play: "m9 5 11 7-11 7Z",
     pause: "M8 5v14M16 5v14",
     volume: "m11 5-6 4H2v6h3l6 4ZM15 8c2 2 2 6 0 8M18 5c4 4 4 10 0 14",

@@ -8,3 +8,5 @@ dist/
 !.env.example
 GIT_CHECKPOINT.txt
 *.sha256
+/docs/references/
+/qa/alpha-021/reference-comparison.png

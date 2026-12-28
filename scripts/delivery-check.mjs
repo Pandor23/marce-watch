@@ -32,7 +32,7 @@ const b = await chromium.launch({
 try {
   const p = await b.newPage();
   await p.goto(base, { waitUntil: "networkidle" });
-  await p.getByRole("button", { name: "Entrar a la sala" }).click();
+  await p.getByRole("button", { name: "Reproducir", exact: true }).click();
   await p.waitForFunction(
     () => document.querySelector("video").currentTime > 0.2,
   );
@@ -40,10 +40,10 @@ try {
 } finally {
   await b.close();
 }
-const gallery = await fs.readFile("qa/gallery.html", "utf8");
+const gallery = await fs.readFile("qa/alpha-021/gallery.html", "utf8");
 for (const m of gallery.matchAll(/(?:href|src)="([^"]+)"/g)) {
   if (m[1].startsWith("http")) continue;
-  await fs.access(path.resolve("qa", m[1]));
+  await fs.access(path.resolve("qa/alpha-021", m[1]));
 }
 checks.push({ name: "All gallery file links exist", status: "PASS" });
 const { getKickChatUrl } = await import("../src/config/chat.ts");
@@ -73,7 +73,7 @@ checks.push({
   advisories: 0,
 });
 await fs.writeFile(
-  "qa/delivery-checks.json",
+  "qa/alpha-021/delivery-checks.json",
   JSON.stringify({ utc: new Date().toISOString(), checks }, null, 2),
 );
 console.log(JSON.stringify(checks));

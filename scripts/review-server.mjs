@@ -17,6 +17,9 @@ const types = {
   ".css": "text/css; charset=utf-8",
   ".svg": "image/svg+xml",
   ".webm": "video/webm",
+  ".webp": "image/webp",
+  ".ttf": "font/ttf",
+  ".woff2": "font/woff2",
   ".json": "application/json",
   ".png": "image/png",
 };

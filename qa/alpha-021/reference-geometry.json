@@ -1,0 +1,85 @@
+{
+  "viewport": {
+    "width": 1672,
+    "height": 941
+  },
+  "method": "Reference rectangles estimated from visible borders in user-supplied image; output rectangles measured in browser.",
+  "reference": {
+    "player": {
+      "x": 20,
+      "y": 144,
+      "width": 1192,
+      "height": 618
+    },
+    "chat": {
+      "x": 1226,
+      "y": 144,
+      "width": 435,
+      "height": 621
+    },
+    "kick": {
+      "x": 174,
+      "y": 792,
+      "width": 524,
+      "height": 90
+    },
+    "patreon": {
+      "x": 738,
+      "y": 792,
+      "width": 534,
+      "height": 90
+    }
+  },
+  "actual": {
+    "player": {
+      "x": 20.0625,
+      "y": 143.890625,
+      "width": 1190.03125,
+      "height": 618.84375
+    },
+    "chat": {
+      "x": 1226.8125,
+      "y": 143.890625,
+      "width": 433.484375,
+      "height": 618.84375
+    },
+    "kick": {
+      "x": 173.875,
+      "y": 792,
+      "width": 524.3125,
+      "height": 89.9375
+    },
+    "patreon": {
+      "x": 738.3125,
+      "y": 792,
+      "width": 533.5625,
+      "height": 89.9375
+    }
+  },
+  "differences": {
+    "player": {
+      "x": 0.06,
+      "y": -0.11,
+      "width": -1.97,
+      "height": 0.84
+    },
+    "chat": {
+      "x": 0.81,
+      "y": -0.11,
+      "width": -1.52,
+      "height": -2.16
+    },
+    "kick": {
+      "x": -0.12,
+      "y": 0,
+      "width": 0.31,
+      "height": -0.06
+    },
+    "patreon": {
+      "x": 0.31,
+      "y": 0,
+      "width": -0.44,
+      "height": -0.06
+    }
+  }
+}
