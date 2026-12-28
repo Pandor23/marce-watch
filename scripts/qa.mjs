@@ -1,7 +1,9 @@
 import fs from "node:fs/promises";
 import { chromium } from "playwright";
 import AxeBuilder from "@axe-core/playwright";
-const base = "http://127.0.0.1:4173/marce-watch/";
+const base = process.env.MARCE_QA_BASE || "http://127.0.0.1:4173/marce-watch/";
+const output = process.env.MARCE_QA_OUTPUT || "qa/alpha-021";
+await fs.mkdir(output + "/screenshots", { recursive: true });
 const browser = await chromium.launch({
   executablePath:
     process.env.MARCE_BROWSER ||
@@ -36,14 +38,14 @@ async function fresh(viewport = { width: 1920, height: 1080 }, query = "") {
     if (r.status() >= 400) badResources.push(r.url());
   });
   p.on("request", (r) => {
-    if (!r.url().startsWith("http://127.0.0.1:4173/")) external.push(r.url());
+    if (!r.url().startsWith(new URL(base).origin + "/")) external.push(r.url());
   });
   await p.goto(base + query, { waitUntil: "networkidle" });
   return { context, p };
 }
 const screenshot = (p, name) =>
   p.screenshot({
-    path: `qa/alpha-021/screenshots/${name}.png`,
+    path: `${output}/screenshots/${name}.png`,
     fullPage: true,
   });
 try {
@@ -318,7 +320,7 @@ try {
     return { errors: 0, badResources: 0, external: 0 };
   });
   await fs.writeFile(
-    "qa/alpha-021/results.json",
+    output + "/results.json",
     JSON.stringify(
       {
         utc: new Date().toISOString(),

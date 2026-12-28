@@ -53,3 +53,9 @@ Respaldo intacto: commit `7890fa9`, etiqueta `alpha-0.2-review` y rama `work/alp
 Esta revisión trabaja en `work/alpha-0.2.1-minimal`. No se hizo push ni despliegue. El workflow de Pages continúa manual, restringido a main y aprobación explícita. Las [condiciones de Pages](https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features#pages) y sus [límites](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) no convierten este alojamiento estático en servidor multimedia.
 
 No publicar ni avanzar a otra Alpha antes de la aprobación humana. Los informes de Alpha 0.2 se conservan como antecedentes; los de 0.2.1 y la carpeta `qa/alpha-021/` corresponden a esta revisión.
+
+## Publicación Alpha 0.3
+
+La aprobación artística definitiva del usuario y director de diseño corresponde a `cd7ba40` y se registra en [ARTISTIC_APPROVAL_ALPHA_021.md](docs/ARTISTIC_APPROVAL_ALPHA_021.md). Alpha 0.3 es una fase de distribución de ese mismo diseño: no añade funciones multimedia ni modifica la interfaz. El manifiesto y verificador de `qa/alpha-03/` / `scripts/verify-approved-design.mjs` comprueban la integridad del diseño antes del build de Pages.
+
+Los informes de esta fase están en `MARCE_WATCH_ALPHA_03_REPORT.md` y `MARCE_WATCH_ALPHA_03_QA.md`; su estado de publicación y QA público se actualizará al finalizar. Las instrucciones previas de no publicar de Alpha 0.2.1 quedan satisfechas por esta aprobación explícita. El paquete de la aplicación conserva su versión técnica del checkpoint aprobado para no alterar sus archivos congelados.
