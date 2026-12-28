@@ -25,3 +25,5 @@ Los navegadores con bloqueo de cookies externas y Safari/iOS físico aún requie
 `READY_FOR_HUMAN_MARCE_WATCH_ALPHA_04_REVIEW` — revisión preparada con limitaciones de integración explícitas; no aprobación de funcionalidad total.
 
 Accesibilidad con iframe real: el análisis automatizado no detectó infracciones en escritorio/móvil, pero marcó comprobaciones incompletas de contraste sobre fondos, etiquetado de región, enlace dentro de texto y subtítulos. No equivale a una certificación WCAG; el video de prueba es silencioso. Detalle en `qa/alpha-04/live-accessibility.json`.
+
+Actualización humana: Kick muestra «Demasiados intentos. Por favor, inténtalo más tarde», según el usuario. Se detienen todos los intentos y se cierra el navegador temporal de autenticación. No hay reintentos automáticos ni elusión. Login completo y envío: PENDIENTES por bloqueo temporal; se validarán manualmente cuando se levante. Las pruebas sin inicio de sesión conservan sus resultados.

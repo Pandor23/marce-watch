@@ -58,3 +58,9 @@ El workflow de publicación conserva la barrera de aprobación de Alpha 0.2.1/0.
 Sin contratación, dominios, nuevas dependencias ni integración multimedia. Presupuesto de servicios: USD 0.
 
 `READY_FOR_HUMAN_MARCE_WATCH_ALPHA_04_REVIEW`
+
+## Actualización de autorización humana
+
+El usuario reportó el mensaje de Kick «Demasiados intentos. Por favor, inténtalo más tarde» y ordenó detener los intentos de autenticación. Se cerró la sesión temporal de navegador y no se programan ni ejecutan reintentos automáticos. No se intentará eludir el bloqueo. El bloqueo fue reportado por el usuario; no se capturó su formulario ni se inspeccionaron credenciales.
+
+Inicio de sesión completo y envío de mensajes: **PENDIENTES POR BLOQUEO TEMPORAL REPORTADO**. Se retomarán manualmente cuando Kick permita el acceso y el usuario lo indique. Las pruebas sin autenticación ya realizadas y el diseño aprobado permanecen sin cambios.
