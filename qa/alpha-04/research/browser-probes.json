@@ -1,0 +1,137 @@
+{
+  "utc": "2026-12-28T23:36:22.331Z",
+  "results": [
+    {
+      "name": "kick-popout",
+      "url": "https://kick.com/popout/marceocamppo/chat",
+      "context": "Controlled harness at https://pandor23.github.io origin, not deployed",
+      "documents": [
+        {
+          "origin": "https://pandor23.github.io",
+          "status": 200,
+          "csp": null,
+          "xFrameOptions": null
+        },
+        {
+          "origin": "https://kick.com",
+          "status": 200,
+          "csp": null,
+          "xFrameOptions": null
+        },
+        {
+          "origin": "https://kick.com",
+          "status": 200,
+          "csp": null,
+          "xFrameOptions": null
+        },
+        {
+          "origin": "https://js.stripe.com",
+          "status": 200,
+          "csp": "base-uri 'none'; connect-src 'self' https://r.stripe.com; default-src 'self'; font-src 'none'; form-action 'none'; frame-src https://m.stripe.network; img-src https://q.stripe.com; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; report-uri https://q.stripe.com/csp-report",
+          "xFrameOptions": null
+        },
+        {
+          "origin": "https://m.stripe.network",
+          "status": 200,
+          "csp": "base-uri 'none'; connect-src https://m.stripe.network https://m.stripe.com; default-src 'none'; font-src https://m.stripe.network https://fonts.gstatic.com; form-action 'none'; frame-src https://m.stripe.network https://js.stripe.com; img-src https://m.stripe.network https://m.stripe.com https://b.stripecdn.com; script-src https://m.stripe.network 'sha256-e357n1PxCJ8d03/QCSKaHFmHF1JADyvSHdSfshxM494=' 'sha256-5DA+a07wxWmEka9IdoWjSPVHb17Cp5284/lJzfbl8KA=' 'sha256-/5Guo2nzv5n/w6ukZpOBZOtTJBJPSkJ6mhHpnBgm3Ls='; style-src https://m.stripe.network; report-uri https://q.stripe.com/csp-report",
+          "xFrameOptions": null
+        }
+      ],
+      "frames": [
+        {
+          "origin": "https://kick.com",
+          "text": "Chat\nRegala 1 suscripción para tomar la posición 1\nRegala 1 suscripción para tomar la posición 1\nObjetivo de seguidores\n\n564 / 616\n\n\n\n\nEnviar un mensaje",
+          "inputs": 1,
+          "images": 0,
+          "buttons": [
+            "",
+            "Regala 1 suscripción para tomar la posición 1Regala 1 suscripción para tomar la posición 1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "origin": "https://js.stripe.com",
+          "text": "",
+          "inputs": 0,
+          "images": 0,
+          "buttons": []
+        },
+        {
+          "origin": "https://m.stripe.network",
+          "text": "",
+          "inputs": 0,
+          "images": 0,
+          "buttons": []
+        }
+      ],
+      "errors": [
+        "Permissions policy violation: bluetooth is not allowed in this document."
+      ],
+      "sockets": [
+        {
+          "origin": "wss://realtime.us-east-1.platform.kick.com",
+          "received": 5,
+          "sent": 1
+        }
+      ]
+    },
+    {
+      "name": "kickcx",
+      "url": "https://chat.kick.cx/embed/marceocamppo",
+      "context": "Controlled harness at https://pandor23.github.io origin, not deployed",
+      "documents": [
+        {
+          "origin": "https://pandor23.github.io",
+          "status": 200,
+          "csp": null,
+          "xFrameOptions": null
+        },
+        {
+          "origin": "https://chat.kick.cx",
+          "status": 200,
+          "csp": null,
+          "xFrameOptions": null
+        }
+      ],
+      "frames": [
+        {
+          "origin": "https://chat.kick.cx",
+          "text": "Chat\n\nInicia sesión para enviar mensajes\n\nIniciar sesión con Kick\n\nmarceocamppo - Kick Chat Embed",
+          "inputs": 1,
+          "images": 2,
+          "buttons": [
+            "",
+            "Reanudar chat",
+            "Streamer",
+            "marceocamppo",
+            "Iniciar sesión con Kick",
+            ""
+          ]
+        },
+        {
+          "origin": "null",
+          "text": "",
+          "inputs": 0,
+          "images": 0,
+          "buttons": []
+        }
+      ],
+      "errors": [
+        "Error fetching 7TV profile"
+      ],
+      "sockets": [
+        {
+          "origin": "wss://ws-chat.kick.cx",
+          "received": 4,
+          "sent": 5
+        }
+      ]
+    }
+  ]
+}

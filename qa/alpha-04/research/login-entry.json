@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-28T23:38:13.011Z",
+  "loginPopup": {
+    "origin": "https://id.kick.com",
+    "path": "/login",
+    "title": "",
+    "buttons": [
+      "Iniciar sesión",
+      "Registrarse",
+      "",
+      "¿Olvidaste la contraseña?",
+      "Iniciar sesión",
+      "",
+      ""
+    ],
+    "text": "Iniciar sesión\nRegistrarse\nCorreo electrónico o nombre de usuario\nContraseña\n¿Olvidaste la contraseña?\nIniciar sesión\n\no continúa con"
+  },
+  "localIframe": "https://chat.kick.cx/embed/marceocamppo",
+  "noCredentialsEntered": true
+}

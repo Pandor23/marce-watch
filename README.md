@@ -59,3 +59,9 @@ No publicar ni avanzar a otra Alpha antes de la aprobación humana. Los informes
 La aprobación artística definitiva del usuario y director de diseño corresponde a `cd7ba40` y se registra en [ARTISTIC_APPROVAL_ALPHA_021.md](docs/ARTISTIC_APPROVAL_ALPHA_021.md). Alpha 0.3 es una fase de distribución de ese mismo diseño: no añade funciones multimedia ni modifica la interfaz. El manifiesto y verificador de `qa/alpha-03/` / `scripts/verify-approved-design.mjs` comprueban la integridad del diseño antes del build de Pages.
 
 Los informes de esta fase están en `MARCE_WATCH_ALPHA_03_REPORT.md` y `MARCE_WATCH_ALPHA_03_QA.md`; su estado de publicación y QA público se actualizará al finalizar. Las instrucciones previas de no publicar de Alpha 0.2.1 quedan satisfechas por esta aprobación explícita. El paquete de la aplicación conserva su versión técnica del checkpoint aprobado para no alterar sus archivos congelados.
+
+## Alpha 0.4 — rama local de revisión
+
+Desde f250732, trabajo en `work/alpha-0.4-kick-social`. Dos enlaces oficiales activos e iframe externo de Kick.CX para marceocamppo. Diseño y reproductor conservados. No publicar antes de revisión humana. El chat es una integración parcial: carga y acceso oficial probados; login completo, envío, mensajes en vivo, emotes e insignias pendientes. Véanse `MARCE_WATCH_ALPHA_04_REPORT.md` y `MARCE_WATCH_ALPHA_04_QA.md`.
+
+Comandos actuales: `npm run build`, `npm run qa`, `node scripts/qa-kick-live.mjs` y `node scripts/verify-alpha04-scope.mjs`. El QA de aplicación aísla el iframe; el segundo script prueba el proveedor real por separado. Galería: `qa/alpha-04/gallery.html`. Producción continúa en Alpha 0.3.
