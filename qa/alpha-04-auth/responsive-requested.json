@@ -1,0 +1,234 @@
+{
+  "utc": "2026-12-28T23:57:39.292Z",
+  "scope": "Anonymous real-provider page; no login attempts; desktop viewport emulation",
+  "results": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "horizontalOverflow": false,
+        "verticalOverflow": false,
+        "components": [
+          {
+            "selector": ".brand-link",
+            "left": 195.828125,
+            "top": 24.9375,
+            "right": 779.75,
+            "bottom": 140.296875,
+            "width": 583.921875,
+            "height": 115.359375,
+            "withinViewport": true
+          },
+          {
+            "selector": ".player-frame",
+            "left": 23.03125,
+            "top": 165.234375,
+            "right": 1389.578125,
+            "bottom": 875.859375,
+            "width": 1366.546875,
+            "height": 710.625,
+            "withinViewport": true
+          },
+          {
+            "selector": ".chat-card",
+            "left": 1408.765625,
+            "top": 165.234375,
+            "right": 1906.546875,
+            "bottom": 875.859375,
+            "width": 497.78125,
+            "height": 710.625,
+            "withinViewport": true
+          },
+          {
+            "selector": ".support-button",
+            "left": 199.65625,
+            "top": 909.46875,
+            "right": 801.671875,
+            "bottom": 1012.75,
+            "width": 602.015625,
+            "height": 103.28125,
+            "withinViewport": true
+          },
+          {
+            "selector": ".support-button",
+            "left": 847.75,
+            "top": 909.46875,
+            "right": 1460.515625,
+            "bottom": 1012.75,
+            "width": 612.765625,
+            "height": 103.28125,
+            "withinViewport": true
+          }
+        ],
+        "supportLabels": [
+          {
+            "text": "SUSCRÍBETE EN KICK",
+            "clipped": false
+          },
+          {
+            "text": "MIS REDES",
+            "clipped": false
+          }
+        ],
+        "visualScale": 1
+      }
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1600,
+          "height": 900
+        },
+        "horizontalOverflow": false,
+        "verticalOverflow": false,
+        "components": [
+          {
+            "selector": ".brand-link",
+            "left": 163.1875,
+            "top": 20.4375,
+            "right": 649.78125,
+            "bottom": 117.234375,
+            "width": 486.59375,
+            "height": 96.796875,
+            "withinViewport": true
+          },
+          {
+            "selector": ".player-frame",
+            "left": 19.1875,
+            "top": 137.6875,
+            "right": 1157.984375,
+            "bottom": 729.875,
+            "width": 1138.796875,
+            "height": 592.1875,
+            "withinViewport": true
+          },
+          {
+            "selector": ".chat-card",
+            "left": 1173.96875,
+            "top": 137.6875,
+            "right": 1588.796875,
+            "bottom": 729.875,
+            "width": 414.828125,
+            "height": 592.1875,
+            "withinViewport": true
+          },
+          {
+            "selector": ".support-button",
+            "left": 166.375,
+            "top": 757.890625,
+            "right": 668.125,
+            "bottom": 843.953125,
+            "width": 501.75,
+            "height": 86.0625,
+            "withinViewport": true
+          },
+          {
+            "selector": ".support-button",
+            "left": 706.515625,
+            "top": 757.890625,
+            "right": 1217.09375,
+            "bottom": 843.953125,
+            "width": 510.578125,
+            "height": 86.0625,
+            "withinViewport": true
+          }
+        ],
+        "supportLabels": [
+          {
+            "text": "SUSCRÍBETE EN KICK",
+            "clipped": false
+          },
+          {
+            "text": "MIS REDES",
+            "clipped": false
+          }
+        ],
+        "visualScale": 1
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "horizontalOverflow": false,
+        "verticalOverflow": false,
+        "components": [
+          {
+            "selector": ".brand-link",
+            "left": 139.578125,
+            "top": 17.15625,
+            "right": 554.8125,
+            "bottom": 100.34375,
+            "width": 415.234375,
+            "height": 83.1875,
+            "withinViewport": true
+          },
+          {
+            "selector": ".player-frame",
+            "left": 16.703125,
+            "top": 117.5,
+            "right": 988.484375,
+            "bottom": 622.84375,
+            "width": 971.78125,
+            "height": 505.34375,
+            "withinViewport": true
+          },
+          {
+            "selector": ".chat-card",
+            "left": 1002.125,
+            "top": 117.5,
+            "right": 1356.109375,
+            "bottom": 622.84375,
+            "width": 353.984375,
+            "height": 505.34375,
+            "withinViewport": true
+          },
+          {
+            "selector": ".support-button",
+            "left": 142.3125,
+            "top": 646.75,
+            "right": 570.53125,
+            "bottom": 720.1875,
+            "width": 428.21875,
+            "height": 73.4375,
+            "withinViewport": true
+          },
+          {
+            "selector": ".support-button",
+            "left": 603.296875,
+            "top": 646.75,
+            "right": 1038.921875,
+            "bottom": 720.1875,
+            "width": 435.625,
+            "height": 73.4375,
+            "withinViewport": true
+          }
+        ],
+        "supportLabels": [
+          {
+            "text": "SUSCRÍBETE EN KICK",
+            "clipped": false
+          },
+          {
+            "text": "MIS REDES",
+            "clipped": false
+          }
+        ],
+        "visualScale": 1
+      }
+    }
+  ]
+}

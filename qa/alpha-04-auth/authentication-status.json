@@ -1,0 +1,15 @@
+{
+  "source": "User reports in this chat; no credential inspection",
+  "dateBuenosAires": "2026-12-28",
+  "personalBrowserAuthorization": "COMPLETED_REPORTED_BY_USER",
+  "automatedAccessToPersonalBrowser": "UNAVAILABLE_HELPER_CWD_ERROR_NO_DEBUG_ENDPOINT",
+  "controlledQABrowser": "TEMPORARY_BLOCK_REPORTED_BY_USER",
+  "authenticationAttempts": "STOPPED_NO_AUTOMATIC_RETRIES",
+  "sessionPersistence": "PENDING_NOT_VERIFIED",
+  "messageSending": "PENDING_NOT_VERIFIED",
+  "realTimeReception": "PENDING_NOT_VERIFIED",
+  "emotesAndBadges": "PENDING_NOT_VERIFIED",
+  "browserClosed": false,
+  "sessionRestarted": false,
+  "designChanged": false
+}

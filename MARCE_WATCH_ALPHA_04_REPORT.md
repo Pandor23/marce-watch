@@ -64,3 +64,11 @@ Sin contratación, dominios, nuevas dependencias ni integración multimedia. Pre
 El usuario reportó el mensaje de Kick «Demasiados intentos. Por favor, inténtalo más tarde» y ordenó detener los intentos de autenticación. Se cerró la sesión temporal de navegador y no se programan ni ejecutan reintentos automáticos. No se intentará eludir el bloqueo. El bloqueo fue reportado por el usuario; no se capturó su formulario ni se inspeccionaron credenciales.
 
 Inicio de sesión completo y envío de mensajes: **PENDIENTES POR BLOQUEO TEMPORAL REPORTADO**. Se retomarán manualmente cuando Kick permita el acceso y el usuario lo indique. Las pruebas sin autenticación ya realizadas y el diseño aprobado permanecen sin cambios.
+
+## Seguimiento de sesión y monitor
+
+Ver `MARCE_WATCH_ALPHA_04_AUTH_QA.md` para la actualización más reciente. El usuario confirmó autorización en Edge personal, pero reportó otro bloqueo al completar el acceso en la ventana de QA. Autenticación y envío automatizados siguen pendientes; no se realizaron reintentos ni se envió un mensaje público.
+
+Ventana existente maximizada para monitor 1366×768, zoom 100 %, sin cerrar navegador ni reiniciar sesión. Resoluciones 1920×1080, 1600×900 y 1366×768: PASS, sin overflow ni componentes principales recortados. Código visual y reproductor intactos respecto a 7d0f4b6.
+
+Producción sigue en Alpha 0.3. La verificación autenticada de Alpha 0.4 sobre Pages no está realizada; se conserva la prohibición de publicar antes de aprobación humana. Nueva galería: `qa/alpha-04-auth/gallery.html`.

@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-28T23:55:20.476Z",
+  "primaryMonitor": {
+    "width": 1366,
+    "height": 768,
+    "workAreaHeight": 728
+  },
+  "windows": [
+    {
+      "origin": "http://127.0.0.1:4173",
+      "bounds": {
+        "left": -8,
+        "top": -8,
+        "width": 1382,
+        "height": 744,
+        "windowState": "maximized"
+      },
+      "viewport": {
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "outerWidth": 1366,
+        "outerHeight": 728,
+        "screenWidth": 1440,
+        "screenHeight": 900,
+        "availableWidth": 1440,
+        "availableHeight": 900,
+        "visualScale": 1,
+        "devicePixelRatio": 1
+      }
+    }
+  ]
+}

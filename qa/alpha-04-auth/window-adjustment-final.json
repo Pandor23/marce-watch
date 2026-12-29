@@ -1,0 +1,22 @@
+[
+  {
+    "origin": "http://127.0.0.1:4173",
+    "bounds": {
+      "left": -8,
+      "top": -8,
+      "width": 1382,
+      "height": 744,
+      "windowState": "maximized"
+    },
+    "viewport": {
+      "innerWidth": 1366,
+      "innerHeight": 640,
+      "outerWidth": 1366,
+      "outerHeight": 728,
+      "zoom": 1,
+      "devicePixelRatio": 1,
+      "horizontalOverflow": false,
+      "verticalOverflow": false
+    }
+  }
+]
