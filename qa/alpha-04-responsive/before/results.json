@@ -1,0 +1,1265 @@
+{
+  "utc": "2026-12-29T00:16:45.808Z",
+  "phase": "before",
+  "scope": "Real provider, anonymous contexts, no login actions; static paused video",
+  "results": [
+    {
+      "name": "desktop-2560",
+      "width": 2560,
+      "height": 1440,
+      "phase": "before",
+      "status": "PASS",
+      "failures": [],
+      "providerLoaded": true,
+      "errors": [],
+      "metrics": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "app": {
+          "x": 0,
+          "y": 0,
+          "width": 2559.984375,
+          "height": 1439.984375,
+          "top": 0,
+          "right": 2559.984375,
+          "bottom": 1439.984375,
+          "left": 0
+        },
+        "player": {
+          "x": 30.71875,
+          "y": 220.3125,
+          "width": 1822.0625,
+          "height": 947.515625,
+          "top": 220.3125,
+          "right": 1852.78125,
+          "bottom": 1167.828125,
+          "left": 30.71875
+        },
+        "chat": {
+          "x": 1878.375,
+          "y": 220.3125,
+          "width": 663.703125,
+          "height": 947.515625,
+          "top": 220.3125,
+          "right": 2542.078125,
+          "bottom": 1167.828125,
+          "left": 1878.375
+        },
+        "iframe": {
+          "x": 1881.375,
+          "y": 363.359375,
+          "width": 657.703125,
+          "height": 801.46875,
+          "top": 363.359375,
+          "right": 2539.078125,
+          "bottom": 1164.828125,
+          "left": 1881.375
+        },
+        "buttons": [
+          {
+            "x": 266.234375,
+            "y": 1212.640625,
+            "width": 802.5625,
+            "height": 137.71875,
+            "top": 1212.640625,
+            "right": 1068.796875,
+            "bottom": 1350.359375,
+            "left": 266.234375
+          },
+          {
+            "x": 1130.234375,
+            "y": 1212.640625,
+            "width": 817.140625,
+            "height": 137.71875,
+            "top": 1212.640625,
+            "right": 1947.375,
+            "bottom": 1350.359375,
+            "left": 1130.234375
+          }
+        ],
+        "pageWidth": 2560,
+        "pageHeight": 1440,
+        "fullBrowserWidth": true,
+        "playerShare": 0.7329985102678375,
+        "media": {
+          "box": {
+            "x": 59.3125,
+            "y": 248.90625,
+            "width": 1764.859375,
+            "height": 890.3125,
+            "top": 248.90625,
+            "right": 1824.171875,
+            "bottom": 1139.21875,
+            "left": 59.3125
+          },
+          "objectFit": "contain",
+          "intrinsicWidth": 960,
+          "intrinsicHeight": 540
+        },
+        "controls": [
+          {
+            "name": "Posición del video",
+            "insidePlayer": true
+          },
+          {
+            "name": "Reproducir",
+            "insidePlayer": true
+          },
+          {
+            "name": "Silenciar",
+            "insidePlayer": true
+          },
+          {
+            "name": "Volumen",
+            "insidePlayer": true
+          },
+          {
+            "name": "Ocultar chat",
+            "insidePlayer": true
+          },
+          {
+            "name": "Pantalla completa",
+            "insidePlayer": true
+          }
+        ],
+        "art": {
+          "header": "100% auto",
+          "bottom": "auto, 100% auto"
+        }
+      }
+    },
+    {
+      "name": "desktop-1920",
+      "width": 1920,
+      "height": 1080,
+      "phase": "before",
+      "status": "PASS",
+      "failures": [],
+      "providerLoaded": true,
+      "errors": [],
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "app": {
+          "x": 0,
+          "y": 0,
+          "width": 1919.984375,
+          "height": 1079.984375,
+          "top": 0,
+          "right": 1919.984375,
+          "bottom": 1079.984375,
+          "left": 0
+        },
+        "player": {
+          "x": 23.03125,
+          "y": 165.234375,
+          "width": 1366.546875,
+          "height": 710.625,
+          "top": 165.234375,
+          "right": 1389.578125,
+          "bottom": 875.859375,
+          "left": 23.03125
+        },
+        "chat": {
+          "x": 1408.765625,
+          "y": 165.234375,
+          "width": 497.78125,
+          "height": 710.625,
+          "top": 165.234375,
+          "right": 1906.546875,
+          "bottom": 875.859375,
+          "left": 1408.765625
+        },
+        "iframe": {
+          "x": 1411.765625,
+          "y": 279.84375,
+          "width": 491.78125,
+          "height": 593.015625,
+          "top": 279.84375,
+          "right": 1903.546875,
+          "bottom": 872.859375,
+          "left": 1411.765625
+        },
+        "buttons": [
+          {
+            "x": 199.65625,
+            "y": 909.46875,
+            "width": 602.015625,
+            "height": 103.28125,
+            "top": 909.46875,
+            "right": 801.671875,
+            "bottom": 1012.75,
+            "left": 199.65625
+          },
+          {
+            "x": 847.75,
+            "y": 909.46875,
+            "width": 612.765625,
+            "height": 103.28125,
+            "top": 909.46875,
+            "right": 1460.515625,
+            "bottom": 1012.75,
+            "left": 847.75
+          }
+        ],
+        "pageWidth": 1920,
+        "pageHeight": 1080,
+        "fullBrowserWidth": true,
+        "playerShare": 0.7329969744462231,
+        "media": {
+          "box": {
+            "x": 45.21875,
+            "y": 187.421875,
+            "width": 1322.140625,
+            "height": 666.21875,
+            "top": 187.421875,
+            "right": 1367.359375,
+            "bottom": 853.640625,
+            "left": 45.21875
+          },
+          "objectFit": "contain",
+          "intrinsicWidth": 960,
+          "intrinsicHeight": 540
+        },
+        "controls": [
+          {
+            "name": "Posición del video",
+            "insidePlayer": true
+          },
+          {
+            "name": "Reproducir",
+            "insidePlayer": true
+          },
+          {
+            "name": "Silenciar",
+            "insidePlayer": true
+          },
+          {
+            "name": "Volumen",
+            "insidePlayer": true
+          },
+          {
+            "name": "Ocultar chat",
+            "insidePlayer": true
+          },
+          {
+            "name": "Pantalla completa",
+            "insidePlayer": true
+          }
+        ],
+        "art": {
+          "header": "100% auto",
+          "bottom": "auto, 100% auto"
+        }
+      }
+    },
+    {
+      "name": "desktop-1600",
+      "width": 1600,
+      "height": 900,
+      "phase": "before",
+      "status": "PASS",
+      "failures": [],
+      "providerLoaded": true,
+      "errors": [],
+      "metrics": {
+        "viewport": {
+          "width": 1600,
+          "height": 900
+        },
+        "app": {
+          "x": 0,
+          "y": 0,
+          "width": 1599.984375,
+          "height": 899.984375,
+          "top": 0,
+          "right": 1599.984375,
+          "bottom": 899.984375,
+          "left": 0
+        },
+        "player": {
+          "x": 19.1875,
+          "y": 137.6875,
+          "width": 1138.796875,
+          "height": 592.1875,
+          "top": 137.6875,
+          "right": 1157.984375,
+          "bottom": 729.875,
+          "left": 19.1875
+        },
+        "chat": {
+          "x": 1173.96875,
+          "y": 137.6875,
+          "width": 414.828125,
+          "height": 592.1875,
+          "top": 137.6875,
+          "right": 1588.796875,
+          "bottom": 729.875,
+          "left": 1173.96875
+        },
+        "iframe": {
+          "x": 1176.96875,
+          "y": 238.078125,
+          "width": 408.828125,
+          "height": 488.796875,
+          "top": 238.078125,
+          "right": 1585.796875,
+          "bottom": 726.875,
+          "left": 1176.96875
+        },
+        "buttons": [
+          {
+            "x": 166.375,
+            "y": 757.890625,
+            "width": 501.75,
+            "height": 86.0625,
+            "top": 757.890625,
+            "right": 668.125,
+            "bottom": 843.953125,
+            "left": 166.375
+          },
+          {
+            "x": 706.515625,
+            "y": 757.890625,
+            "width": 510.578125,
+            "height": 86.0625,
+            "top": 757.890625,
+            "right": 1217.09375,
+            "bottom": 843.953125,
+            "left": 706.515625
+          }
+        ],
+        "pageWidth": 1600,
+        "pageHeight": 900,
+        "fullBrowserWidth": true,
+        "playerShare": 0.7329934025263497,
+        "media": {
+          "box": {
+            "x": 38.171875,
+            "y": 156.671875,
+            "width": 1100.796875,
+            "height": 554.1875,
+            "top": 156.671875,
+            "right": 1138.96875,
+            "bottom": 710.859375,
+            "left": 38.171875
+          },
+          "objectFit": "contain",
+          "intrinsicWidth": 960,
+          "intrinsicHeight": 540
+        },
+        "controls": [
+          {
+            "name": "Posición del video",
+            "insidePlayer": true
+          },
+          {
+            "name": "Reproducir",
+            "insidePlayer": true
+          },
+          {
+            "name": "Silenciar",
+            "insidePlayer": true
+          },
+          {
+            "name": "Volumen",
+            "insidePlayer": true
+          },
+          {
+            "name": "Ocultar chat",
+            "insidePlayer": true
+          },
+          {
+            "name": "Pantalla completa",
+            "insidePlayer": true
+          }
+        ],
+        "art": {
+          "header": "100% auto",
+          "bottom": "auto, 100% auto"
+        }
+      }
+    },
+    {
+      "name": "laptop-1366",
+      "width": 1366,
+      "height": 768,
+      "phase": "before",
+      "status": "PASS",
+      "failures": [],
+      "providerLoaded": true,
+      "errors": [],
+      "metrics": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "app": {
+          "x": 0.328125,
+          "y": 0,
+          "width": 1365.328125,
+          "height": 767.984375,
+          "top": 0,
+          "right": 1365.65625,
+          "bottom": 767.984375,
+          "left": 0.328125
+        },
+        "player": {
+          "x": 16.703125,
+          "y": 117.5,
+          "width": 971.78125,
+          "height": 505.34375,
+          "top": 117.5,
+          "right": 988.484375,
+          "bottom": 622.84375,
+          "left": 16.703125
+        },
+        "chat": {
+          "x": 1002.125,
+          "y": 117.5,
+          "width": 353.984375,
+          "height": 505.34375,
+          "top": 117.5,
+          "right": 1356.109375,
+          "bottom": 622.84375,
+          "left": 1002.125
+        },
+        "iframe": {
+          "x": 1005.125,
+          "y": 207.46875,
+          "width": 347.984375,
+          "height": 412.375,
+          "top": 207.46875,
+          "right": 1353.109375,
+          "bottom": 619.84375,
+          "left": 1005.125
+        },
+        "buttons": [
+          {
+            "x": 142.3125,
+            "y": 646.75,
+            "width": 428.21875,
+            "height": 73.4375,
+            "top": 646.75,
+            "right": 570.53125,
+            "bottom": 720.1875,
+            "left": 142.3125
+          },
+          {
+            "x": 603.296875,
+            "y": 646.75,
+            "width": 435.625,
+            "height": 73.4375,
+            "top": 646.75,
+            "right": 1038.921875,
+            "bottom": 720.1875,
+            "left": 603.296875
+          }
+        ],
+        "pageWidth": 1366,
+        "pageHeight": 768,
+        "fullBrowserWidth": true,
+        "playerShare": 0.7329962639512546,
+        "media": {
+          "box": {
+            "x": 33.34375,
+            "y": 134.140625,
+            "width": 938.46875,
+            "height": 472.03125,
+            "top": 134.140625,
+            "right": 971.8125,
+            "bottom": 606.171875,
+            "left": 33.34375
+          },
+          "objectFit": "contain",
+          "intrinsicWidth": 960,
+          "intrinsicHeight": 540
+        },
+        "controls": [
+          {
+            "name": "Posición del video",
+            "insidePlayer": true
+          },
+          {
+            "name": "Reproducir",
+            "insidePlayer": true
+          },
+          {
+            "name": "Silenciar",
+            "insidePlayer": true
+          },
+          {
+            "name": "Volumen",
+            "insidePlayer": true
+          },
+          {
+            "name": "Ocultar chat",
+            "insidePlayer": true
+          },
+          {
+            "name": "Pantalla completa",
+            "insidePlayer": true
+          }
+        ],
+        "art": {
+          "header": "100% auto",
+          "bottom": "auto, 100% auto"
+        }
+      }
+    },
+    {
+      "name": "native-1366x640",
+      "width": 1366,
+      "height": 640,
+      "phase": "before",
+      "status": "PASS",
+      "failures": [],
+      "providerLoaded": true,
+      "errors": [],
+      "metrics": {
+        "viewport": {
+          "width": 1366,
+          "height": 640
+        },
+        "app": {
+          "x": 114.109375,
+          "y": 0,
+          "width": 1137.765625,
+          "height": 639.984375,
+          "top": 0,
+          "right": 1251.875,
+          "bottom": 639.984375,
+          "left": 114.109375
+        },
+        "player": {
+          "x": 127.75,
+          "y": 97.90625,
+          "width": 809.8125,
+          "height": 421.109375,
+          "top": 97.90625,
+          "right": 937.5625,
+          "bottom": 519.015625,
+          "left": 127.75
+        },
+        "chat": {
+          "x": 948.9375,
+          "y": 97.90625,
+          "width": 294.984375,
+          "height": 421.109375,
+          "top": 97.90625,
+          "right": 1243.921875,
+          "bottom": 519.015625,
+          "left": 948.9375
+        },
+        "iframe": {
+          "x": 951.9375,
+          "y": 192.046875,
+          "width": 288.984375,
+          "height": 323.96875,
+          "top": 192.046875,
+          "right": 1240.921875,
+          "bottom": 516.015625,
+          "left": 951.9375
+        },
+        "buttons": [
+          {
+            "x": 232.421875,
+            "y": 538.9375,
+            "width": 356.90625,
+            "height": 61.203125,
+            "top": 538.9375,
+            "right": 589.328125,
+            "bottom": 600.140625,
+            "left": 232.421875
+          },
+          {
+            "x": 616.625,
+            "y": 538.9375,
+            "width": 362.96875,
+            "height": 61.203125,
+            "top": 538.9375,
+            "right": 979.59375,
+            "bottom": 600.140625,
+            "left": 616.625
+          }
+        ],
+        "pageWidth": 1366,
+        "pageHeight": 640,
+        "fullBrowserWidth": false,
+        "playerShare": 0.732996732996733,
+        "media": {
+          "box": {
+            "x": 142.125,
+            "y": 112.28125,
+            "width": 781.046875,
+            "height": 392.34375,
+            "top": 112.28125,
+            "right": 923.171875,
+            "bottom": 504.625,
+            "left": 142.125
+          },
+          "objectFit": "contain",
+          "intrinsicWidth": 960,
+          "intrinsicHeight": 540
+        },
+        "controls": [
+          {
+            "name": "Posición del video",
+            "insidePlayer": true
+          },
+          {
+            "name": "Reproducir",
+            "insidePlayer": true
+          },
+          {
+            "name": "Silenciar",
+            "insidePlayer": true
+          },
+          {
+            "name": "Volumen",
+            "insidePlayer": true
+          },
+          {
+            "name": "Ocultar chat",
+            "insidePlayer": true
+          },
+          {
+            "name": "Pantalla completa",
+            "insidePlayer": true
+          }
+        ],
+        "art": {
+          "header": "100% auto",
+          "bottom": "auto, 100% auto"
+        }
+      }
+    },
+    {
+      "name": "wide-2560x1080",
+      "width": 2560,
+      "height": 1080,
+      "phase": "before",
+      "status": "PASS",
+      "failures": [],
+      "providerLoaded": true,
+      "errors": [],
+      "metrics": {
+        "viewport": {
+          "width": 2560,
+          "height": 1080
+        },
+        "app": {
+          "x": 320,
+          "y": 0,
+          "width": 1919.984375,
+          "height": 1079.984375,
+          "top": 0,
+          "right": 2239.984375,
+          "bottom": 1079.984375,
+          "left": 320
+        },
+        "player": {
+          "x": 343.03125,
+          "y": 165.234375,
+          "width": 1366.546875,
+          "height": 710.625,
+          "top": 165.234375,
+          "right": 1709.578125,
+          "bottom": 875.859375,
+          "left": 343.03125
+        },
+        "chat": {
+          "x": 1728.765625,
+          "y": 165.234375,
+          "width": 497.78125,
+          "height": 710.625,
+          "top": 165.234375,
+          "right": 2226.546875,
+          "bottom": 875.859375,
+          "left": 1728.765625
+        },
+        "iframe": {
+          "x": 1731.765625,
+          "y": 279.84375,
+          "width": 491.78125,
+          "height": 593.015625,
+          "top": 279.84375,
+          "right": 2223.546875,
+          "bottom": 872.859375,
+          "left": 1731.765625
+        },
+        "buttons": [
+          {
+            "x": 519.65625,
+            "y": 909.46875,
+            "width": 602.015625,
+            "height": 103.28125,
+            "top": 909.46875,
+            "right": 1121.671875,
+            "bottom": 1012.75,
+            "left": 519.65625
+          },
+          {
+            "x": 1167.75,
+            "y": 909.46875,
+            "width": 612.765625,
+            "height": 103.28125,
+            "top": 909.46875,
+            "right": 1780.515625,
+            "bottom": 1012.75,
+            "left": 1167.75
+          }
+        ],
+        "pageWidth": 2560,
+        "pageHeight": 1080,
+        "fullBrowserWidth": false,
+        "playerShare": 0.7329969744462231,
+        "media": {
+          "box": {
+            "x": 365.21875,
+            "y": 187.421875,
+            "width": 1322.140625,
+            "height": 666.21875,
+            "top": 187.421875,
+            "right": 1687.359375,
+            "bottom": 853.640625,
+            "left": 365.21875
+          },
+          "objectFit": "contain",
+          "intrinsicWidth": 960,
+          "intrinsicHeight": 540
+        },
+        "controls": [
+          {
+            "name": "Posición del video",
+            "insidePlayer": true
+          },
+          {
+            "name": "Reproducir",
+            "insidePlayer": true
+          },
+          {
+            "name": "Silenciar",
+            "insidePlayer": true
+          },
+          {
+            "name": "Volumen",
+            "insidePlayer": true
+          },
+          {
+            "name": "Ocultar chat",
+            "insidePlayer": true
+          },
+          {
+            "name": "Pantalla completa",
+            "insidePlayer": true
+          }
+        ],
+        "art": {
+          "header": "100% auto",
+          "bottom": "auto, 100% auto"
+        }
+      }
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "phase": "before",
+      "status": "PASS",
+      "failures": [],
+      "providerLoaded": true,
+      "errors": [],
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "app": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1050.796875,
+          "top": 0,
+          "right": 768,
+          "bottom": 1050.796875,
+          "left": 0
+        },
+        "player": {
+          "x": 9.203125,
+          "y": 96,
+          "width": 753.421875,
+          "height": 423.796875,
+          "top": 96,
+          "right": 762.625,
+          "bottom": 519.796875,
+          "left": 9.203125
+        },
+        "chat": {
+          "x": 9.203125,
+          "y": 615.796875,
+          "width": 753.421875,
+          "height": 400,
+          "top": 615.796875,
+          "right": 762.625,
+          "bottom": 1015.796875,
+          "left": 9.203125
+        },
+        "iframe": {
+          "x": 12.203125,
+          "y": 700.09375,
+          "width": 747.421875,
+          "height": 312.703125,
+          "top": 700.09375,
+          "right": 759.625,
+          "bottom": 1012.796875,
+          "left": 12.203125
+        },
+        "buttons": [
+          {
+            "x": 17.203125,
+            "y": 537.796875,
+            "width": 360.703125,
+            "height": 60,
+            "top": 537.796875,
+            "right": 377.90625,
+            "bottom": 597.796875,
+            "left": 17.203125
+          },
+          {
+            "x": 393.90625,
+            "y": 537.796875,
+            "width": 360.71875,
+            "height": 60,
+            "top": 537.796875,
+            "right": 754.625,
+            "bottom": 597.796875,
+            "left": 393.90625
+          }
+        ],
+        "pageWidth": 768,
+        "pageHeight": 1051,
+        "fullBrowserWidth": true,
+        "playerShare": 0.5,
+        "media": {
+          "box": {
+            "x": 19.203125,
+            "y": 106,
+            "width": 733.421875,
+            "height": 403.796875,
+            "top": 106,
+            "right": 752.625,
+            "bottom": 509.796875,
+            "left": 19.203125
+          },
+          "objectFit": "contain",
+          "intrinsicWidth": 960,
+          "intrinsicHeight": 540
+        },
+        "controls": [
+          {
+            "name": "Posición del video",
+            "insidePlayer": true
+          },
+          {
+            "name": "Reproducir",
+            "insidePlayer": true
+          },
+          {
+            "name": "Silenciar",
+            "insidePlayer": true
+          },
+          {
+            "name": "Volumen",
+            "insidePlayer": true
+          },
+          {
+            "name": "Ocultar chat",
+            "insidePlayer": true
+          },
+          {
+            "name": "Pantalla completa",
+            "insidePlayer": true
+          }
+        ],
+        "art": {
+          "header": "100% auto",
+          "bottom": "auto, 100% auto"
+        }
+      }
+    },
+    {
+      "name": "iphone",
+      "width": 390,
+      "height": 844,
+      "phase": "before",
+      "status": "PASS",
+      "failures": [],
+      "providerLoaded": true,
+      "errors": [],
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "app": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        },
+        "player": {
+          "x": 8,
+          "y": 83,
+          "width": 374,
+          "height": 210.375,
+          "top": 83,
+          "right": 382,
+          "bottom": 293.375,
+          "left": 8
+        },
+        "chat": {
+          "x": 8,
+          "y": 383.375,
+          "width": 374,
+          "height": 360,
+          "top": 383.375,
+          "right": 382,
+          "bottom": 743.375,
+          "left": 8
+        },
+        "iframe": {
+          "x": 10,
+          "y": 466.671875,
+          "width": 370,
+          "height": 274.703125,
+          "top": 466.671875,
+          "right": 380,
+          "bottom": 741.375,
+          "left": 10
+        },
+        "buttons": [
+          {
+            "x": 12,
+            "y": 311.375,
+            "width": 178,
+            "height": 54,
+            "top": 311.375,
+            "right": 190,
+            "bottom": 365.375,
+            "left": 12
+          },
+          {
+            "x": 200,
+            "y": 311.375,
+            "width": 178,
+            "height": 54,
+            "top": 311.375,
+            "right": 378,
+            "bottom": 365.375,
+            "left": 200
+          }
+        ],
+        "pageWidth": 390,
+        "pageHeight": 844,
+        "fullBrowserWidth": true,
+        "playerShare": 0.5,
+        "media": {
+          "box": {
+            "x": 17,
+            "y": 92,
+            "width": 356,
+            "height": 192.375,
+            "top": 92,
+            "right": 373,
+            "bottom": 284.375,
+            "left": 17
+          },
+          "objectFit": "contain",
+          "intrinsicWidth": 960,
+          "intrinsicHeight": 540
+        },
+        "controls": [
+          {
+            "name": "Posición del video",
+            "insidePlayer": true
+          },
+          {
+            "name": "Reproducir",
+            "insidePlayer": true
+          },
+          {
+            "name": "Silenciar",
+            "insidePlayer": true
+          },
+          {
+            "name": "Ocultar chat",
+            "insidePlayer": true
+          },
+          {
+            "name": "Pantalla completa",
+            "insidePlayer": true
+          }
+        ],
+        "art": {
+          "header": "1200px auto",
+          "bottom": "auto, 100% auto"
+        }
+      }
+    },
+    {
+      "name": "android",
+      "width": 360,
+      "height": 800,
+      "phase": "before",
+      "status": "PASS",
+      "failures": [],
+      "providerLoaded": true,
+      "errors": [],
+      "metrics": {
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "app": {
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 800,
+          "top": 0,
+          "right": 360,
+          "bottom": 800,
+          "left": 0
+        },
+        "player": {
+          "x": 8,
+          "y": 83,
+          "width": 344,
+          "height": 193.5,
+          "top": 83,
+          "right": 352,
+          "bottom": 276.5,
+          "left": 8
+        },
+        "chat": {
+          "x": 8,
+          "y": 366.5,
+          "width": 344,
+          "height": 360,
+          "top": 366.5,
+          "right": 352,
+          "bottom": 726.5,
+          "left": 8
+        },
+        "iframe": {
+          "x": 10,
+          "y": 464.09375,
+          "width": 340,
+          "height": 260.40625,
+          "top": 464.09375,
+          "right": 350,
+          "bottom": 724.5,
+          "left": 10
+        },
+        "buttons": [
+          {
+            "x": 12,
+            "y": 294.5,
+            "width": 163,
+            "height": 54,
+            "top": 294.5,
+            "right": 175,
+            "bottom": 348.5,
+            "left": 12
+          },
+          {
+            "x": 185,
+            "y": 294.5,
+            "width": 163,
+            "height": 54,
+            "top": 294.5,
+            "right": 348,
+            "bottom": 348.5,
+            "left": 185
+          }
+        ],
+        "pageWidth": 360,
+        "pageHeight": 800,
+        "fullBrowserWidth": true,
+        "playerShare": 0.5,
+        "media": {
+          "box": {
+            "x": 17,
+            "y": 92,
+            "width": 326,
+            "height": 175.5,
+            "top": 92,
+            "right": 343,
+            "bottom": 267.5,
+            "left": 17
+          },
+          "objectFit": "contain",
+          "intrinsicWidth": 960,
+          "intrinsicHeight": 540
+        },
+        "controls": [
+          {
+            "name": "Posición del video",
+            "insidePlayer": true
+          },
+          {
+            "name": "Reproducir",
+            "insidePlayer": true
+          },
+          {
+            "name": "Silenciar",
+            "insidePlayer": true
+          },
+          {
+            "name": "Ocultar chat",
+            "insidePlayer": true
+          },
+          {
+            "name": "Pantalla completa",
+            "insidePlayer": true
+          }
+        ],
+        "art": {
+          "header": "1200px auto",
+          "bottom": "auto, 100% auto"
+        }
+      }
+    },
+    {
+      "name": "mobile-320",
+      "width": 320,
+      "height": 568,
+      "phase": "before",
+      "status": "PASS",
+      "failures": [],
+      "providerLoaded": true,
+      "errors": [],
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "app": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 739,
+          "top": 0,
+          "right": 320,
+          "bottom": 739,
+          "left": 0
+        },
+        "player": {
+          "x": 8,
+          "y": 83,
+          "width": 304,
+          "height": 171,
+          "top": 83,
+          "right": 312,
+          "bottom": 254,
+          "left": 8
+        },
+        "chat": {
+          "x": 8,
+          "y": 344,
+          "width": 304,
+          "height": 360,
+          "top": 344,
+          "right": 312,
+          "bottom": 704,
+          "left": 8
+        },
+        "iframe": {
+          "x": 10,
+          "y": 441.59375,
+          "width": 300,
+          "height": 260.40625,
+          "top": 441.59375,
+          "right": 310,
+          "bottom": 702,
+          "left": 10
+        },
+        "buttons": [
+          {
+            "x": 12,
+            "y": 272,
+            "width": 143,
+            "height": 54,
+            "top": 272,
+            "right": 155,
+            "bottom": 326,
+            "left": 12
+          },
+          {
+            "x": 165,
+            "y": 272,
+            "width": 143,
+            "height": 54,
+            "top": 272,
+            "right": 308,
+            "bottom": 326,
+            "left": 165
+          }
+        ],
+        "pageWidth": 320,
+        "pageHeight": 739,
+        "fullBrowserWidth": true,
+        "playerShare": 0.5,
+        "media": {
+          "box": {
+            "x": 17,
+            "y": 92,
+            "width": 286,
+            "height": 153,
+            "top": 92,
+            "right": 303,
+            "bottom": 245,
+            "left": 17
+          },
+          "objectFit": "contain",
+          "intrinsicWidth": 960,
+          "intrinsicHeight": 540
+        },
+        "controls": [
+          {
+            "name": "Posición del video",
+            "insidePlayer": true
+          },
+          {
+            "name": "Reproducir",
+            "insidePlayer": true
+          },
+          {
+            "name": "Silenciar",
+            "insidePlayer": true
+          },
+          {
+            "name": "Ocultar chat",
+            "insidePlayer": true
+          },
+          {
+            "name": "Pantalla completa",
+            "insidePlayer": true
+          }
+        ],
+        "art": {
+          "header": "1200px auto",
+          "bottom": "auto, 100% auto"
+        }
+      }
+    }
+  ]
+}

@@ -65,3 +65,7 @@ Los informes de esta fase están en `MARCE_WATCH_ALPHA_03_REPORT.md` y `MARCE_WA
 Desde f250732, trabajo en `work/alpha-0.4-kick-social`. Dos enlaces oficiales activos e iframe externo de Kick.CX para marceocamppo. Diseño y reproductor conservados. No publicar antes de revisión humana. El chat es una integración parcial: carga y acceso oficial probados; login completo, envío, mensajes en vivo, emotes e insignias pendientes. Véanse `MARCE_WATCH_ALPHA_04_REPORT.md` y `MARCE_WATCH_ALPHA_04_QA.md`.
 
 Comandos actuales: `npm run build`, `npm run qa`, `node scripts/qa-kick-live.mjs` y `node scripts/verify-alpha04-scope.mjs`. El QA de aplicación aísla el iframe; el segundo script prueba el proveedor real por separado. Galería: `qa/alpha-04/gallery.html`. Producción continúa en Alpha 0.3.
+
+## Revisión visual responsive de Alpha 0.4
+
+Rama `work/alpha-0.4-responsive-review`, desde b6866ec. Solo CSS de distribución: ancho completo, 72/28 y chat más alto, manteniendo arte y reproductor. Comparativas: `qa/alpha-04-responsive/comparison.html`. Informes actuales: `MARCE_WATCH_ALPHA_04_RESPONSIVE_REPORT.md` y `MARCE_WATCH_ALPHA_04_RESPONSIVE_QA.md`. Kick.CX autenticado continúa pendiente y no se realizan nuevos intentos. No publicar sin aprobación visual humana.

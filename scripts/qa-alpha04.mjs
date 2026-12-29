@@ -2,7 +2,8 @@ import fs from "node:fs/promises";
 import { chromium } from "playwright";
 import AxeBuilder from "@axe-core/playwright";
 const base = process.env.MARCE_QA_BASE || "http://127.0.0.1:4173/marce-watch/";
-const output = process.env.MARCE_QA_OUTPUT || "qa/alpha-04/application";
+const output =
+  process.env.MARCE_QA_OUTPUT || "qa/alpha-04-responsive/functional";
 await fs.mkdir(output + "/screenshots", { recursive: true });
 const browser = await chromium.launch({
   executablePath:
@@ -89,11 +90,15 @@ try {
         };
       });
       assert(r.scrollWidth <= w + 1, "Horizontal scroll");
+      const media = await p
+        .locator("video")
+        .evaluate((v) => ({
+          fit: getComputedStyle(v).objectFit,
+          ratio: v.videoWidth / v.videoHeight,
+        }));
       assert(
-        w > 900
-          ? Math.abs(r.ratio - 1.925) < 0.08
-          : Math.abs(r.ratio - 16 / 9) < 0.02,
-        "Player ratio",
+        media.fit === "contain" && Math.abs(media.ratio - 16 / 9) < 0.01,
+        "Video aspect / containment",
       );
       if (w > 900) {
         assert(
@@ -101,8 +106,8 @@ try {
           "Unnecessary vertical scroll " + r.pageHeight,
         );
         assert(
-          Math.abs(r.playerWidthShare - 0.733) < 0.015,
-          "Width differs from official reference",
+          Math.abs(r.playerWidthShare - 0.72) < 0.015,
+          "Width differs from approved responsive allocation",
         );
         assert(r.top <= h * 0.16 + 2, "Player not immediately visible");
       } else assert(r.chat.top >= r.player.bottom, "Chat not below player");

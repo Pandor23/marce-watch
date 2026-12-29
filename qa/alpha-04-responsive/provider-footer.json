@@ -1,0 +1,66 @@
+{
+  "utc": "2026-12-29T00:20:41.739Z",
+  "scope": "Anonymous provider footer only; never clicked login",
+  "results": [
+    {
+      "name": "native",
+      "width": 1366,
+      "height": 640,
+      "status": "PASS",
+      "anonymousFooterReachable": true,
+      "loginButtonBounds": {
+        "x": 1069.046875,
+        "y": 571.4375,
+        "width": 191.140625,
+        "height": 36
+      },
+      "authenticatedComposer": "PENDING_NO_AUTHENTICATION_ATTEMPT",
+      "realMessagesEmotesBadges": "PENDING"
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "status": "PASS",
+      "anonymousFooterReachable": true,
+      "loginButtonBounds": {
+        "x": 282.125,
+        "y": 938.09375,
+        "width": 207.140625,
+        "height": 36
+      },
+      "authenticatedComposer": "PENDING_NO_AUTHENTICATION_ATTEMPT",
+      "realMessagesEmotesBadges": "PENDING"
+    },
+    {
+      "name": "iphone",
+      "width": 390,
+      "height": 844,
+      "status": "PASS",
+      "anonymousFooterReachable": true,
+      "loginButtonBounds": {
+        "x": 99.421875,
+        "y": 759.671875,
+        "width": 191.140625,
+        "height": 36
+      },
+      "authenticatedComposer": "PENDING_NO_AUTHENTICATION_ATTEMPT",
+      "realMessagesEmotesBadges": "PENDING"
+    },
+    {
+      "name": "small-mobile",
+      "width": 320,
+      "height": 568,
+      "status": "PASS",
+      "anonymousFooterReachable": true,
+      "loginButtonBounds": {
+        "x": 64.4375,
+        "y": 482.59375,
+        "width": 191.140625,
+        "height": 36
+      },
+      "authenticatedComposer": "PENDING_NO_AUTHENTICATION_ATTEMPT",
+      "realMessagesEmotesBadges": "PENDING"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "baseline": "b6866ec",
+  "changedRuntimeFiles": [
+    "src/styles.css"
+  ],
+  "protectedFiles": 22,
+  "onlyAuthorizedCSS": true,
+  "paletteUnchanged": true,
+  "fontFamiliesUnchanged": true,
+  "artReferencesUnchanged": true,
+  "publicAssetsUnchanged": true,
+  "playerAndLogoUnchanged": true,
+  "authenticationCodeUnchanged": true,
+  "pass": true
+}
