@@ -1,0 +1,403 @@
+{
+  "utc": "2026-12-29T01:12:28.189Z",
+  "browser": "Installed Microsoft Edge / Chromium",
+  "scope": "Application QA with external iframe isolated; live provider tested separately in research and integration reports",
+  "results": [
+    {
+      "name": "Layout reference-1672",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 941,
+        "scrollWidth": 1672,
+        "viewportHeight": 941,
+        "ratio": 1.6649366918706099,
+        "playerWidthShare": 0.7200030957056758,
+        "top": 131.734375,
+        "player": {
+          "x": 20.0625,
+          "y": 131.734375,
+          "width": 1162.90625,
+          "height": 698.46875,
+          "top": 131.734375,
+          "right": 1182.96875,
+          "bottom": 830.203125,
+          "left": 20.0625
+        },
+        "chat": {
+          "x": 1199.6875,
+          "y": 131.734375,
+          "width": 452.234375,
+          "height": 790.453125,
+          "top": 131.734375,
+          "right": 1651.921875,
+          "bottom": 922.1875,
+          "left": 1199.6875
+        }
+      }
+    },
+    {
+      "name": "Layout desktop-1920",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 1080,
+        "scrollWidth": 1920,
+        "viewportHeight": 1080,
+        "ratio": 1.665841535912679,
+        "playerWidthShare": 0.719992586601968,
+        "top": 151.1875,
+        "player": {
+          "x": 23.03125,
+          "y": 151.1875,
+          "width": 1335.40625,
+          "height": 801.640625,
+          "top": 151.1875,
+          "right": 1358.4375,
+          "bottom": 952.828125,
+          "left": 23.03125
+        },
+        "chat": {
+          "x": 1377.625,
+          "y": 151.1875,
+          "width": 519.34375,
+          "height": 907.21875,
+          "top": 151.1875,
+          "right": 1896.96875,
+          "bottom": 1058.40625,
+          "left": 1377.625
+        }
+      }
+    },
+    {
+      "name": "Accessibility desktop-1920",
+      "status": "PASS",
+      "detail": {
+        "violations": 0
+      }
+    },
+    {
+      "name": "Layout desktop-2560",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 1440,
+        "scrollWidth": 2560,
+        "viewportHeight": 1440,
+        "ratio": 1.640438461648972,
+        "playerWidthShare": 0.7199984866828087,
+        "top": 201.59375,
+        "player": {
+          "x": 30,
+          "y": 201.59375,
+          "width": 1784.15625,
+          "height": 1087.609375,
+          "top": 201.59375,
+          "right": 1814.15625,
+          "bottom": 1289.203125,
+          "left": 30
+        },
+        "chat": {
+          "x": 1836.15625,
+          "y": 201.59375,
+          "width": 693.84375,
+          "height": 1209.609375,
+          "top": 201.59375,
+          "right": 2530,
+          "bottom": 1411.203125,
+          "left": 1836.15625
+        }
+      }
+    },
+    {
+      "name": "Layout laptop",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 768,
+        "scrollWidth": 1366,
+        "viewportHeight": 768,
+        "ratio": 1.6744691983587146,
+        "playerWidthShare": 0.7199947899398474,
+        "top": 107.515625,
+        "player": {
+          "x": 16.390625,
+          "y": 107.515625,
+          "width": 950.078125,
+          "height": 567.390625,
+          "top": 107.515625,
+          "right": 966.46875,
+          "bottom": 674.90625,
+          "left": 16.390625
+        },
+        "chat": {
+          "x": 980.125,
+          "y": 107.515625,
+          "width": 369.484375,
+          "height": 642.484375,
+          "top": 107.515625,
+          "right": 1349.609375,
+          "bottom": 750,
+          "left": 980.125
+        }
+      }
+    },
+    {
+      "name": "Layout wide-short",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 800,
+        "scrollWidth": 1920,
+        "viewportHeight": 800,
+        "ratio": 2.2756949621897964,
+        "playerWidthShare": 0.719992586601968,
+        "top": 112,
+        "player": {
+          "x": 23.03125,
+          "y": 112,
+          "width": 1335.40625,
+          "height": 586.8125,
+          "top": 112,
+          "right": 1358.4375,
+          "bottom": 698.8125,
+          "left": 23.03125
+        },
+        "chat": {
+          "x": 1377.625,
+          "y": 112,
+          "width": 519.34375,
+          "height": 670,
+          "top": 112,
+          "right": 1896.96875,
+          "bottom": 782,
+          "left": 1377.625
+        }
+      }
+    },
+    {
+      "name": "Layout tablet",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 1271,
+        "scrollWidth": 768,
+        "viewportHeight": 1024,
+        "ratio": 1.7777900674704126,
+        "playerWidthShare": 0.5,
+        "top": 96,
+        "player": {
+          "x": 9.203125,
+          "y": 96,
+          "width": 753.421875,
+          "height": 423.796875,
+          "top": 96,
+          "right": 762.625,
+          "bottom": 519.796875,
+          "left": 9.203125
+        },
+        "chat": {
+          "x": 9.203125,
+          "y": 615.796875,
+          "width": 753.421875,
+          "height": 620,
+          "top": 615.796875,
+          "right": 762.625,
+          "bottom": 1235.796875,
+          "left": 9.203125
+        }
+      }
+    },
+    {
+      "name": "Layout iphone",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 975,
+        "scrollWidth": 390,
+        "viewportHeight": 844,
+        "ratio": 1.7777777777777777,
+        "playerWidthShare": 0.5,
+        "top": 83,
+        "player": {
+          "x": 8,
+          "y": 83,
+          "width": 374,
+          "height": 210.375,
+          "top": 83,
+          "right": 382,
+          "bottom": 293.375,
+          "left": 8
+        },
+        "chat": {
+          "x": 8,
+          "y": 383.375,
+          "width": 374,
+          "height": 557.03125,
+          "top": 383.375,
+          "right": 382,
+          "bottom": 940.40625,
+          "left": 8
+        }
+      }
+    },
+    {
+      "name": "Accessibility iphone",
+      "status": "PASS",
+      "detail": {
+        "violations": 0
+      }
+    },
+    {
+      "name": "Layout android",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 930,
+        "scrollWidth": 360,
+        "viewportHeight": 800,
+        "ratio": 1.7777777777777777,
+        "playerWidthShare": 0.5,
+        "top": 83,
+        "player": {
+          "x": 8,
+          "y": 83,
+          "width": 344,
+          "height": 193.5,
+          "top": 83,
+          "right": 352,
+          "bottom": 276.5,
+          "left": 8
+        },
+        "chat": {
+          "x": 8,
+          "y": 366.5,
+          "width": 344,
+          "height": 528,
+          "top": 366.5,
+          "right": 352,
+          "bottom": 894.5,
+          "left": 8
+        }
+      }
+    },
+    {
+      "name": "Layout mobile-320",
+      "status": "PASS",
+      "detail": {
+        "pageHeight": 799,
+        "scrollWidth": 320,
+        "viewportHeight": 568,
+        "ratio": 1.7777777777777777,
+        "playerWidthShare": 0.5,
+        "top": 83,
+        "player": {
+          "x": 8,
+          "y": 83,
+          "width": 304,
+          "height": 171,
+          "top": 83,
+          "right": 312,
+          "bottom": 254,
+          "left": 8
+        },
+        "chat": {
+          "x": 8,
+          "y": 344,
+          "width": 304,
+          "height": 420,
+          "top": 344,
+          "right": 312,
+          "bottom": 764,
+          "left": 8
+        }
+      }
+    },
+    {
+      "name": "Minimal viewer interface",
+      "status": "PASS",
+      "detail": {
+        "viewerText": "Saltar al reproductor\nMARCE WATCH\nVideo de prueba\nPosición del video\nVolumen\n0:00 / 0:07\n\nCHAT DE KICK\n\nChat externo de Kick.CX · funciones en verificación. Abrir en Kick\n\nSUSCRÍBETE EN KICK\nMIS REDES"
+      }
+    },
+    {
+      "name": "Play / pause directly",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Mute / volume / seek",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Fullscreen enter / exit",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Hide chat / expand / restore",
+      "status": "PASS",
+      "detail": {
+        "before": 1329,
+        "after": 1868
+      }
+    },
+    {
+      "name": "Official chat iframe / social links / playback continuity",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Keyboard / reduced motion",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "State offline",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "State loading",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "State error",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Real media error / retry",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Constrained CPU playback",
+      "status": "PASS",
+      "detail": {
+        "frames": 7,
+        "dropped": 1
+      }
+    },
+    {
+      "name": "Console / resources / network",
+      "status": "PASS",
+      "detail": {
+        "errors": 0,
+        "badResources": 0,
+        "external": 0
+      }
+    }
+  ],
+  "a11y": [
+    {
+      "state": "desktop-1920",
+      "violations": []
+    },
+    {
+      "state": "iphone",
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "badResources": [],
+  "external": [],
+  "performance": {
+    "domNodes": 94,
+    "resourceBytes": 408648
+  }
+}

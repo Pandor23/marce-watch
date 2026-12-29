@@ -1,0 +1,10 @@
+{
+  "scope": "Known credential-shaped patterns, tracked text in all commits to publish, and dist allowlist; not proof of absence of every possible secret",
+  "commits": 4,
+  "textVersionsInspected": 250,
+  "suspectFiles": [],
+  "forbiddenTrackedPaths": [],
+  "badDist": [],
+  "distFileCount": 11,
+  "pass": true
+}
