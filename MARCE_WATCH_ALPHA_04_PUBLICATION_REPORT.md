@@ -1,24 +1,45 @@
-# MARCE WATCH — Publicación Alpha 0.4
+# MARCE WATCH — Alpha 0.4 publicada
 
-## Autorización y alcance
+Estado: **MARCE_WATCH_ALPHA_04_PUBLISHED_QA_PASS**. Fecha: 28-12-2026 (Argentina).
 
-El usuario autorizó expresamente publicar el checkpoint c188adb el 28-12-2026 (Argentina). Se conserva el código runtime íntegro: distribución 72/28, arte Sakura Neon, video demo original sin audio, chat Kick.CX y enlaces oficiales Kick/Linktree. No se integra WatchParty ni se ejecuta la migración de privacidad.
+## Publicación autorizada
 
-## Preflight
+[Producción](https://pandor23.github.io/marce-watch/) · [Workflow exitoso](https://github.com/Pandor23/marce-watch/actions/runs/52423343810). Commit desplegado: 656a8bb6a27cc0639e08e9d19280ff1518e8ad68. Checkpoint artístico/técnico de referencia: c188adb.
 
-- Build y TypeScript: PASS.
-- Regresión local: 24 PASS, 0 FAIL. Proveedor externo aislado en esa suite; no cuenta como validación autenticada del chat.
-- Auditoría de cuatro commits nuevos: 250 versiones de archivos de texto revisadas con patrones de credenciales; cero coincidencias. No es una garantía absoluta de ausencia de secretos.
-- Arte y runtime: idénticos a c188adb, validados por manifiesto.
-- Producción contiene solo 11 recursos dist minificados, sin source maps, informes, QA, prototipos ni investigaciones. El código ejecutado en navegador sigue siendo público.
-- Guarda de publicación actualizada al manifiesto aprobado de Alpha 0.4. Workflow manual y acotado a main.
+El usuario autorizó expresamente esta publicación. Los 23 archivos del ámbito runtime/configuración coinciden con c188adb: Sakura Neon, distribución 72/28, video demo original sin audio, chat más amplio y enlaces oficiales Kick/Linktree. No se rediseñó ni modificó el reproductor. El botón conserva el texto aprobado del checkpoint, SUSCRÍBETE EN KICK, y MIS REDES abre Linktree. Ambos abren pestaña nueva sin interrumpir reproducción.
 
-## Chat: alcance pendiente
+La única modificación de herramienta previa al despliegue fue apuntar la guarda de aprobación al manifiesto Alpha 0.4. El workflow sigue manual, limitado a main y art_approved=true. GitHub Pages y repositorio público permanecen activos.
 
-No se inicia ni reintenta autenticación Kick.CX. Persistencia de sesión, envío con cuenta real, recepción real sostenida, emotes e insignias continúan pendientes de validación autenticada. Mostrar el iframe y su pantalla de acceso no equivale a integración completamente validada.
+## QA ejecutado
 
-## Evidencia
+- Build y TypeScript: PASS local y CI.
+- Regresión local: 24 PASS, 0 FAIL.
+- Regresión sobre la página pública: 24 PASS, 0 FAIL. En estas suites se aísla el iframe para probar la aplicación; no sustituyen QA autenticado del chat.
+- Prueba pública adicional sin interceptar recursos: siete resoluciones, todas PASS: 2560×1440, 1920×1080, 1600×900, 1366×768, tablet 768×1024, móvil 390×844 y 360×800. Sin overflow horizontal; en escritorio sin scroll vertical innecesario; video contain, relación 16:9; proporción 72/28. En móvil el chat se apila debajo y admite scroll vertical.
+- Reproducción/pausa, volumen, silencio, seek, fullscreen, ocultar/restaurar chat, enlaces seguros y continuidad: PASS. Estados demo offline/carga/error, recuperación tras error y CPU limitada: PASS. Accesibilidad automatizada: cero infracciones detectadas en los estados evaluados; no certificación exhaustiva.
+- Los 11 recursos públicos coinciden con el build autorizado; minificación activa y sin source maps. Solo dist se sube a Pages: no informes, QA ni investigaciones.
+- Prueba live: cero pageerrors, errores de consola de aplicación y respuestas HTTP fallidas observadas.
 
-[Preflight y respaldo](qa/alpha-04-publication/approval-and-backup.json) · [Auditoría](qa/alpha-04-publication/publication-audit.json) · [Suite local](qa/alpha-04-publication/local-functional/results.json) · [Build](qa/alpha-04-publication/build-manifest.json).
+## Kick.CX: límite explícito
 
-La verificación pública y los datos del despliegue se incorporarán después de publicar.
+Iframe real visible desde GitHub Pages; pantalla anónima de acceso cargada y WebSocket con actividad. Se visualizaron mensajes públicos existentes del canal, sin enviar ninguno ni registrar sus textos en JSON. Eso no demuestra actualización en tiempo real ni permisos de envío.
+
+**Autenticación completa, persistencia de sesión, envío con cuenta real, recepción sostenida en tiempo real, emotes e insignias siguen pendientes.** No se pulsó login ni se reintentó autenticación. La página conserva la identificación de funciones del proveedor en verificación; el video lleva Vídeo de prueba.
+
+Pruebas de móvil en Edge emulado, no dispositivo iPhone/Safari o Android físico. Sin integración multimedia de producción.
+
+## Auditoría y separación
+
+Patrones conocidos de credenciales revisados en 250 versiones de texto de los cuatro commits previos nuevos: cero coincidencias. Los archivos de publicación también se revisan antes del checkpoint final. No es garantía absoluta de ausencia de cualquier secreto. No se publican perfiles, cookies, tokens ni claves de emisión.
+
+Las ramas work/alpha-0.5-watchparty-research (d301796) y work/alpha-0.4.1-privacy-research (889c67e) permanecen independientes. No se mezclaron sus commits ni se migró privacidad. No contratación ni pagos.
+
+## Respaldo y rollback
+
+Alpha 0.3 preservada: f250732 y tag backup-alpha-03-before-alpha04-20261228, publicado como respaldo. Bundle verificado con historia completa y copia de los 11 recursos públicos anteriores. El HTML coincide con la verificación pública histórica (diferencia de finales de línea respecto del build antiguo documentada). [Procedimiento sin force push](MARCE_WATCH_ALPHA_04_ROLLBACK.md). No se ejecutó rollback.
+
+## Evidencias
+
+[Galería](qa/alpha-04-publication/index.html) · [Deploy](qa/alpha-04-publication/deployment.json) · [Auditoría](qa/alpha-04-publication/publication-audit.json) · [QA local](qa/alpha-04-publication/local-functional/results.json) · [QA público funcional](qa/alpha-04-publication/public-functional/results.json) · [QA público live](qa/alpha-04-publication/public-live/results.json) · [Hashes públicos](qa/alpha-04-publication/public-assets.json).
+
+El PASS corresponde a la publicación y funcionamiento verificado de Alpha 0.4 con las limitaciones del chat explícitas; no certifica la autenticación del proveedor.
