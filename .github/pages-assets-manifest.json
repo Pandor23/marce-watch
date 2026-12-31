@@ -1,5 +1,5 @@
 {
-  "approvedDesign": "cd7ba400912e768261323718598a6d5f90fc195f",
+  "approvedCommit": "c188adb0694006e74f2a17d798cebb7c6ac4df05",
   "base": "/marce-watch/",
   "files": [
     {
@@ -23,14 +23,14 @@
       "sha256": "98028b93381d9cab837d41d34e3c5ad5411e7e779a33fc30ca15a8f7717eaca1"
     },
     {
-      "file": "assets/index-BlPXLoaK.js",
-      "bytes": 233391,
-      "sha256": "2948bab76a66e2f363dcf6c57af5452b4d2452b8bde9f28af3e92121b38d9909"
+      "file": "assets/index-C3Old817.css",
+      "bytes": 14174,
+      "sha256": "579b09e9d088285d4beecfe33d003a91a7722648219d0f2b7a5ab9b67d91f0b4"
     },
     {
-      "file": "assets/index-BqSfKZgr.css",
-      "bytes": 12916,
-      "sha256": "a70e4ade8d0c7035ecaabf849a4ce24148e2a590fed27929ae6ff8c70414bbe7"
+      "file": "assets/index-DDXDOmhK.js",
+      "bytes": 232236,
+      "sha256": "846ba3bdac871d7c877b7a2572e8a197dc8c008c394d3ccc7b10f06d08c79d52"
     },
     {
       "file": "favicon.svg",
@@ -50,7 +50,9 @@
     {
       "file": "index.html",
       "bytes": 571,
-      "sha256": "0400535b41badcf30de37090cbce3143d1787f77ffc4f4a9db7080301e8122d7"
+      "sha256": "5d44cb989411e36bc6e1e8bb767955b44b74419430a7054d94fa3362357f77e4",
+      "publishedSha256": "8b4f5b7c698acabcb818837f89217a907ef55646e4653c77931ac58e88578f58",
+      "publishedBytes": 570
     },
     {
       "file": "media/sakura-demo.webm",

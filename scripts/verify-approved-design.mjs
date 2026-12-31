@@ -2,7 +2,7 @@ import fs from "node:fs";
 import crypto from "node:crypto";
 import { execFileSync } from "node:child_process";
 const manifest = JSON.parse(
-  fs.readFileSync("qa/alpha-04-publication/approved-design-manifest.json", "utf8"),
+  fs.readFileSync(".github/approved-design-manifest.json", "utf8"),
 );
 const actual = execFileSync(
   "git",

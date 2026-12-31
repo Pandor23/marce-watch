@@ -1,9 +1,0 @@
-{
-  "source": "User report in this chat",
-  "dateBuenosAires": "2026-12-28",
-  "message": "Demasiados intentos. Por favor, inténtalo más tarde",
-  "authentication": "PENDING_TEMPORARY_BLOCK_REPORTED",
-  "sending": "PENDING_AUTHENTICATION",
-  "action": "Stop authentication attempts, close temporary browser, no automatic retries, no bypass",
-  "resume": "Manual verification only after restriction is lifted and user indicates readiness"
-}

@@ -1,12 +1,65 @@
+# Regenerable dependencies and builds
 node_modules/
 dist/
 .local/
-*.log
+.cache/
+coverage/
+playwright-report/
+test-results/
+# QA, experiments and browser sessions belong only to local storage
+/qa/
+/lab/
+/vendor/
+/backups/
+/recordings/
+/segments/
+/hls/
+**/*-browser-profile/
+**/browser-profiles/
+**/profiles/
+**/screenshots/
+**/captures/
+# Archives, installers, telemetry and private state
 *.zip
+*.7z
+*.tar
+*.gz
+*.bundle
+*.sha256
+*.log
+*.tmp
+*.bak
+*.dpapi
+*.har
+*.pem
+*.key
+*.pfx
+*.p12
+*.exe
+*.dll
+*.msi
 .env
 .env.*
 !.env.example
+Cookies
+Cookies-journal
+Login Data
+Local State
+storage-state*.json
+storageState*.json
+auth-state*.json
+# Captures/media are not source code. Only the approved silent demo is allowed.
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.webm
+*.mkv
+*.mov
+*.m3u8
+*.m4s
+!/public/media/sakura-demo.webm
 GIT_CHECKPOINT.txt
-*.sha256
 /docs/references/
-/qa/alpha-021/reference-comparison.png
+service.json
